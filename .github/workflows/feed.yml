@@ -13,10 +13,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python feed.py
+           - run: python feed.py
+        env:
+          KAYNAK_URL: ${{ secrets.KAYNAK_URL }}
       - run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add yandex_direct_feed_indirimli.xml
+          git add data.xml
           git commit -m "Feed guncellendi" || echo "Degisiklik yok"
           git push
