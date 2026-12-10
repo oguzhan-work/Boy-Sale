@@ -1,7 +1,7 @@
 import re, urllib.request
 
-KAYNAK = "https://superstep.ru/upload/yandex_direct_feed.xml"
-CIKTI = "yandex_direct_feed_indirimli.xml"
+KAYNAK = __import__("os").environ["KAYNAK_URL"]
+CIKTI = "data.xml"
 
 istek = urllib.request.Request(KAYNAK, headers={"User-Agent": "Mozilla/5.0"})
 metin = urllib.request.urlopen(istek, timeout=120).read().decode("utf-8")
