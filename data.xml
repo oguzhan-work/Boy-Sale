@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13 03:30">
+<yml_catalog date="2026-12-13 08:30">
   <shop>
     <name>Интернет-магазин SuperStep</name>
     <company>Интернет-магазин SuperStep</company>
@@ -16,9 +16,9 @@
       <category id="79" parentId="76">Ботинки</category>
       <category id="99" parentId="93">Футболки</category>
       <category id="102" parentId="93">Поло</category>
+      <category id="94" parentId="93">Куртки</category>
       <category id="96" parentId="93">Спортивные штаны</category>
       <category id="81" parentId="76">Сланцы</category>
-      <category id="94" parentId="93">Куртки</category>
       <category id="182" parentId="93">Платья</category>
       <category id="80" parentId="76">Слипоны</category>
       <category id="184" parentId="93">Пуховики</category>
@@ -108,7 +108,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="366" available="true">
-        <custom_score>456</custom_score>
+        <custom_score>455</custom_score>
         <url>https://superstep.ru/product/ADBB5476_R00/</url>
         <name>Мужские кеды adidas GAZELLE</name>
         <vendor>adidas</vendor>
@@ -208,7 +208,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="387" available="true">
-        <custom_score>167</custom_score>
+        <custom_score>169</custom_score>
         <url>https://superstep.ru/product/DR101173744_C0657/</url>
         <name>Кроссовки diadora N.92 L</name>
         <vendor>diadora</vendor>
@@ -228,7 +228,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="390" available="true">
-        <custom_score>6</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/DM22008_001/</url>
         <name>Женские ботинки Dr. Martens 1460 PASCAL SALLY</name>
         <vendor>Dr. Martens</vendor>
@@ -248,7 +248,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="392" available="true">
-        <custom_score>252</custom_score>
+        <custom_score>243</custom_score>
         <url>https://superstep.ru/product/DM11822_006/</url>
         <name>Ботинки Dr. Martens 1460</name>
         <vendor>Dr. Martens</vendor>
@@ -560,7 +560,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="441" available="true">
-        <custom_score>3</custom_score>
+        <custom_score>2</custom_score>
         <url>https://superstep.ru/product/LJM00101036D01_M0003/</url>
         <name>Мужские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -581,7 +581,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="447" available="true">
-        <custom_score>42</custom_score>
+        <custom_score>40</custom_score>
         <url>https://superstep.ru/product/LJW00101022M19_CA003/</url>
         <name>Женские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -681,7 +681,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="453" available="true">
-        <custom_score>29</custom_score>
+        <custom_score>30</custom_score>
         <url>https://superstep.ru/product/LJW50501008B13_CB001/</url>
         <name>Женские ботинки Lumberjack KRISTY</name>
         <vendor>Lumberjack</vendor>
@@ -699,6 +699,27 @@
         <picture>https://superstep.ru/upload/iblock/957/3mo7nq9guggf2tyji1nxet6s4qovsx76/LJW50501008B13CB001.jpg</picture>
         <collectionId>woman_botinki</collectionId>
         <collectionId>category_c</collectionId>
+      </offer>
+      <offer id="457" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/NF00CP07_HV21/</url>
+        <name>Мужская куртка The North Face MC MURDO 2</name>
+        <vendor>The North Face</vendor>
+        <model>MC MURDO 2</model>
+        <typePrefix>Мужские куртки</typePrefix>
+        <categoryId>94</categoryId>
+        <sales_notes>Скидка 30%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>33990.00</price>
+        <oldprice>48990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Черный</param>
+        <description>Пуховик от The North Face выполнен из водонепроницаемого материала с использованием технологии DryVent. Модель утеплена натуральным гусиным пухом. Детали: утепленный отстегивающийся капюшон, обшитый искусственным мехом; </description>
+        <picture>https://superstep.ru/upload/iblock/955/8l7uwb6yp7i5syswdto45t5yopbpyoxx/NF00CP07HV21.jpg</picture>
+        <collectionId>man_kurtki</collectionId>
+        <collectionId>obuv_bs</collectionId>
+        <collectionId>category_a</collectionId>
       </offer>
       <offer id="458" available="true">
         <custom_score>126</custom_score>
@@ -761,7 +782,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="462" available="true">
-        <custom_score>101</custom_score>
+        <custom_score>100</custom_score>
         <url>https://superstep.ru/product/LJW00101017D01_M0006/</url>
         <name>Женские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -821,7 +842,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="465" available="true">
-        <custom_score>5</custom_score>
+        <custom_score>6</custom_score>
         <url>https://superstep.ru/product/LJW00101017D01_M0007/</url>
         <name>Женские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -861,7 +882,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="474" available="true">
-        <custom_score>8</custom_score>
+        <custom_score>9</custom_score>
         <url>https://superstep.ru/product/LJM00101036B01_CB001/</url>
         <name>Мужские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -881,7 +902,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="475" available="true">
-        <custom_score>26</custom_score>
+        <custom_score>23</custom_score>
         <url>https://superstep.ru/product/LJM00101037B01_CB001/</url>
         <name>Мужские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -901,7 +922,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="477" available="true">
-        <custom_score>7</custom_score>
+        <custom_score>6</custom_score>
         <url>https://superstep.ru/product/LJM00101038H01_CD004/</url>
         <name>Мужские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -941,7 +962,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="479" available="true">
-        <custom_score>148</custom_score>
+        <custom_score>147</custom_score>
         <url>https://superstep.ru/product/LJW00101023D01_CD017/</url>
         <name>Женские ботинки Lumberjack RIVER</name>
         <vendor>Lumberjack</vendor>
@@ -961,7 +982,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="480" available="true">
-        <custom_score>55</custom_score>
+        <custom_score>54</custom_score>
         <url>https://superstep.ru/product/LJW50501007D01_CB001/</url>
         <name>Женские ботинки Lumberjack KRISTY</name>
         <vendor>Lumberjack</vendor>
@@ -981,7 +1002,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="481" available="true">
-        <custom_score>153</custom_score>
+        <custom_score>151</custom_score>
         <url>https://superstep.ru/product/LJW50501007D01_M0010/</url>
         <name>Женские ботинки Lumberjack KRISTY</name>
         <vendor>Lumberjack</vendor>
@@ -1001,7 +1022,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="482" available="true">
-        <custom_score>127</custom_score>
+        <custom_score>122</custom_score>
         <url>https://superstep.ru/product/LJW50501008B13_CA001/</url>
         <name>Женские ботинки Lumberjack KRISTY</name>
         <vendor>Lumberjack</vendor>
@@ -1021,7 +1042,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="484" available="true">
-        <custom_score>40</custom_score>
+        <custom_score>39</custom_score>
         <url>https://superstep.ru/product/PL76844_008/</url>
         <name>Ботинки Palladium Pampa Shield</name>
         <vendor>Palladium</vendor>
@@ -1220,7 +1241,7 @@
         <collectionId>man_polo</collectionId>
       </offer>
       <offer id="559" available="true">
-        <custom_score>179</custom_score>
+        <custom_score>177</custom_score>
         <url>https://superstep.ru/product/XH7611_166/</url>
         <name>Мужские Спортивные штаны Lacoste</name>
         <vendor>Lacoste</vendor>
@@ -1538,7 +1559,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="591" available="true">
-        <custom_score>97</custom_score>
+        <custom_score>94</custom_score>
         <url>https://superstep.ru/product/DM21797_001/</url>
         <name>Женские ботинки Dr. Martens 1460 SERENA</name>
         <vendor>Dr. Martens</vendor>
@@ -6606,7 +6627,7 @@
         <collectionId>man_kurtki</collectionId>
       </offer>
       <offer id="2242" available="true">
-        <custom_score>144</custom_score>
+        <custom_score>145</custom_score>
         <url>https://superstep.ru/product/BH2043_43S/</url>
         <name>Мужская Куртка LACOSTE</name>
         <vendor>Lacoste</vendor>
@@ -6884,7 +6905,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="2340" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/BF9043_031/</url>
         <name>Женский пуховик Lacoste OUTERWEAR</name>
         <vendor>Lacoste</vendor>
@@ -10269,7 +10290,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3077" available="true">
-        <custom_score>240</custom_score>
+        <custom_score>238</custom_score>
         <url>https://superstep.ru/product/ADNFY6023_R00/</url>
         <name>Женские кроссовки adidas HOOPS 2.0 MID</name>
         <vendor>adidas</vendor>
@@ -10329,7 +10350,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3108" available="true">
-        <custom_score>33</custom_score>
+        <custom_score>32</custom_score>
         <url>https://superstep.ru/product/ADNHE4954_R00/</url>
         <name>Мужская футболка adidas TREFOIL T-SHIRT</name>
         <vendor>adidas</vendor>
@@ -10349,7 +10370,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3131" available="true">
-        <custom_score>1</custom_score>
+        <custom_score>2</custom_score>
         <url>https://superstep.ru/product/RBIE6679_R00/</url>
         <name>Женские кроссовки Reebok CLUB C EXTRA</name>
         <vendor>Reebok</vendor>
@@ -10609,7 +10630,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3271" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/ADNH20791_R00/</url>
         <name>Мужская куртка adidas CB DOWN JKT</name>
         <vendor>adidas</vendor>
@@ -11089,7 +11110,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3371" available="true">
-        <custom_score>385</custom_score>
+        <custom_score>384</custom_score>
         <url>https://superstep.ru/product/CH217124_KK001/</url>
         <name>Мужские спортивные штаны Champion IST INSTITUTIONALS</name>
         <vendor>Champion</vendor>
@@ -11228,7 +11249,7 @@
         <collectionId>man_futbolki</collectionId>
       </offer>
       <offer id="3427" available="true">
-        <custom_score>11</custom_score>
+        <custom_score>10</custom_score>
         <url>https://superstep.ru/product/PM535660_01/</url>
         <name>Мужская толстовка PUMA SWxP Graphic Hoodie TR</name>
         <vendor>PUMA</vendor>
@@ -11368,7 +11389,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3451" available="true">
-        <custom_score>24</custom_score>
+        <custom_score>23</custom_score>
         <url>https://superstep.ru/product/PM536114_01/</url>
         <name>Мужская толстовка PUMA Fandom Hoodie TR</name>
         <vendor>PUMA</vendor>
@@ -11388,7 +11409,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3452" available="true">
-        <custom_score>20</custom_score>
+        <custom_score>19</custom_score>
         <url>https://superstep.ru/product/PM536114_04/</url>
         <name>Мужская толстовка PUMA Fandom Hoodie TR</name>
         <vendor>PUMA</vendor>
@@ -11608,7 +11629,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="3593" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>1</custom_score>
         <url>https://superstep.ru/product/ADNH20752_R00/</url>
         <name>Куртка adidas SUPER PUFFY JACKET</name>
         <vendor>adidas</vendor>
@@ -14324,7 +14345,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4099" available="true">
-        <custom_score>7</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/PM390462_01/</url>
         <name>Мужские кроссовки PUMA Slipstream Neymar Jr</name>
         <vendor>PUMA</vendor>
@@ -15704,7 +15725,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="4313" available="true">
-        <custom_score>193</custom_score>
+        <custom_score>190</custom_score>
         <url>https://superstep.ru/product/746SMA0008_1R5/</url>
         <name>Мужские кроссовки Lacoste ELITE ACTIVE</name>
         <vendor>Lacoste</vendor>
@@ -16202,8 +16223,28 @@
         <collectionId>woman_kedy</collectionId>
         <collectionId>category_c</collectionId>
       </offer>
+      <offer id="4434" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/PL06440_028/</url>
+        <name>Мужские ботинки Palladium PAMPA HI ZIP NBK</name>
+        <vendor>Palladium</vendor>
+        <model>PAMPA HI ZIP NBK</model>
+        <typePrefix>Мужские ботинки</typePrefix>
+        <categoryId>79</categoryId>
+        <sales_notes>Скидка 55%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>7590.00</price>
+        <oldprice>16990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Серый</param>
+        <description>Ботинки PAMPA HI ZIP NBK от Palladium - качественная демисезонная модель для повседневного использования в холодную погоду. Высокие ранты и мыски из вулканизированной резины предохраняют от влаги и грязи. Магия скидок - </description>
+        <picture>https://superstep.ru/upload/iblock/c38/j4mrx17vehdacewzq6im3esn1zgquk5w/PL06440028.jpg</picture>
+        <collectionId>man_botinki</collectionId>
+        <collectionId>category_b</collectionId>
+      </offer>
       <offer id="4435" available="true">
-        <custom_score>6</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/PL08877_008/</url>
         <name>Мужские ботинки Palladium PALLASHOCK OUTCITY</name>
         <vendor>Palladium</vendor>
@@ -16943,7 +16984,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4509" available="true">
-        <custom_score>71</custom_score>
+        <custom_score>73</custom_score>
         <url>https://superstep.ru/product/RB100008491_R00/</url>
         <name>Мужские кроссовки Reebok CLASSIC LEATHER</name>
         <vendor>Reebok</vendor>
@@ -16983,7 +17024,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4512" available="true">
-        <custom_score>43</custom_score>
+        <custom_score>44</custom_score>
         <url>https://superstep.ru/product/RB100008497_R00/</url>
         <name>Женские кроссовки Reebok CLASSIC LEATHER</name>
         <vendor>Reebok</vendor>
@@ -17182,6 +17223,26 @@
         <collectionId>man_sportivnye-shtany</collectionId>
         <collectionId>category_c</collectionId>
       </offer>
+      <offer id="4529" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/JPJM32110A_020/</url>
+        <name>Мужские ботинки Jeep Canyon Mid Waterproof</name>
+        <vendor>Jeep</vendor>
+        <model>Canyon Mid Waterproof</model>
+        <typePrefix>Мужские ботинки</typePrefix>
+        <categoryId>79</categoryId>
+        <sales_notes>Скидка 50%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>6190.00</price>
+        <oldprice>12390.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Коричневый</param>
+        <description>Магия скидок - цена станет ещё приятнее в корзине:)</description>
+        <picture>https://superstep.ru/upload/iblock/8ef/fpzpl9e0ye6nyse4kxk9tnyymdc6ccd9/JPJM32110A020.jpg</picture>
+        <collectionId>man_botinki</collectionId>
+        <collectionId>category_c</collectionId>
+      </offer>
       <offer id="4531" available="true">
         <custom_score>50</custom_score>
         <url>https://superstep.ru/product/JPJM32110A_062/</url>
@@ -17303,7 +17364,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4539" available="true">
-        <custom_score>55</custom_score>
+        <custom_score>57</custom_score>
         <url>https://superstep.ru/product/JPPM32101R_056/</url>
         <name>Мужские ботинки Jeep Powell Will Fur</name>
         <vendor>Jeep</vendor>
@@ -17323,7 +17384,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4540" available="true">
-        <custom_score>37</custom_score>
+        <custom_score>38</custom_score>
         <url>https://superstep.ru/product/JPPM32101R_062/</url>
         <name>Мужские ботинки Jeep Powell Will Fur</name>
         <vendor>Jeep</vendor>
@@ -17943,7 +18004,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4739" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>5</custom_score>
         <url>https://superstep.ru/product/RBID9223_R00/</url>
         <name>Мужские кеды Reebok CLUB C 85</name>
         <vendor>Reebok</vendor>
@@ -17963,7 +18024,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4740" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/RBID9272_R00/</url>
         <name>Мужские кроссовки Reebok CLUB C 85</name>
         <vendor>Reebok</vendor>
@@ -18163,7 +18224,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4766" available="true">
-        <custom_score>141</custom_score>
+        <custom_score>142</custom_score>
         <url>https://superstep.ru/product/746CFA0036_02H/</url>
         <name>Женские кроссовки Lacoste L002 WINTERIZED MID</name>
         <vendor>Lacoste</vendor>
@@ -18183,7 +18244,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="4767" available="true">
-        <custom_score>279</custom_score>
+        <custom_score>278</custom_score>
         <url>https://superstep.ru/product/746CFA0036_GT1/</url>
         <name>Женские кроссовки Lacoste L002 WINTERIZED MID</name>
         <vendor>Lacoste</vendor>
@@ -20019,7 +20080,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5006" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>1</custom_score>
         <url>https://superstep.ru/product/OB112470194_PDB/</url>
         <name>Мужская толстовка OBEY LOWERCASE PIGMENT HOOD</name>
         <vendor>OBEY</vendor>
@@ -20099,7 +20160,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5014" available="true">
-        <custom_score>173</custom_score>
+        <custom_score>172</custom_score>
         <url>https://superstep.ru/product/PL05982_297/</url>
         <name>Мужские ботинки Palladium PAMPA HI ZIP WL</name>
         <vendor>Palladium</vendor>
@@ -20280,7 +20341,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="5027" available="true">
-        <custom_score>169</custom_score>
+        <custom_score>168</custom_score>
         <url>https://superstep.ru/product/PL98863_001/</url>
         <name>Женские ботинки Palladium REVOLT BOOT OVERCRUSH</name>
         <vendor>Palladium</vendor>
@@ -20480,7 +20541,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5054" available="true">
-        <custom_score>12</custom_score>
+        <custom_score>11</custom_score>
         <url>https://superstep.ru/product/DR101179082_D0519/</url>
         <name>Женские кроссовки diadora ROBIN 4</name>
         <vendor>diadora</vendor>
@@ -20720,7 +20781,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5089" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>4</custom_score>
         <url>https://superstep.ru/product/DR502179945_60145/</url>
         <name>Мужская толстовка diadora 1948 ATHL. CLUB</name>
         <vendor>diadora</vendor>
@@ -21239,7 +21300,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5159" available="true">
-        <custom_score>5</custom_score>
+        <custom_score>6</custom_score>
         <url>https://superstep.ru/product/AN822338913_1/</url>
         <name>Женские кеды Anta 8913</name>
         <vendor>Anta</vendor>
@@ -22699,7 +22760,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="5336" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/KKKKFWM000306_R00/</url>
         <name>Мужские кеды Karl Kani 89 LXRY PRM</name>
         <vendor>Karl Kani</vendor>
@@ -23299,7 +23360,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5442" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>1</custom_score>
         <url>https://superstep.ru/product/PM538070_01/</url>
         <name>Мужская футболка PUMA CLASSICS Oversized Tee</name>
         <vendor>PUMA</vendor>
@@ -23399,7 +23460,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="5450" available="true">
-        <custom_score>21</custom_score>
+        <custom_score>20</custom_score>
         <url>https://superstep.ru/product/RB101620309_R00/</url>
         <name>Кроссовки Reebok ZIG KINETICA 2.5 EDGE WINTER</name>
         <vendor>Reebok</vendor>
@@ -23997,7 +24058,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5529" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/TMDW0DW16118_YBR/</url>
         <name>Женская куртка Tommy Jeans GRAFFITI AOP</name>
         <vendor>Tommy Jeans</vendor>
@@ -24457,7 +24518,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5571" available="true">
-        <custom_score>46</custom_score>
+        <custom_score>47</custom_score>
         <url>https://superstep.ru/product/TMWW0WW31998_DW5/</url>
         <name>Женская толстовка Tommy Hilfiger HERITAGE HILFIGER HO</name>
         <vendor>Tommy Hilfiger</vendor>
@@ -25457,7 +25518,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="5689" available="true">
-        <custom_score>23</custom_score>
+        <custom_score>22</custom_score>
         <url>https://superstep.ru/product/PM622985_01/</url>
         <name>Мужская толстовка PUMA Downtown Graphic Hoodie</name>
         <vendor>PUMA</vendor>
@@ -26257,6 +26318,26 @@
         <collectionId>man_krossovki</collectionId>
         <collectionId>category_a</collectionId>
       </offer>
+      <offer id="5769" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/EA7X8X027XK050_00175/</url>
+        <name>Мужские кроссовки EA7 ENGLISH</name>
+        <vendor>EA7</vendor>
+        <model>ENGLISH</model>
+        <typePrefix>Мужские кроссовки</typePrefix>
+        <categoryId>77</categoryId>
+        <sales_notes>Скидка 60%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>8790.00</price>
+        <oldprice>21990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Белый</param>
+        <description>Мода на спортивную одежду вдохновляет и влияет не только на повседневную одежду, но и на кроссовки благодаря техническим материалам и деталям. EA7 персонализировали эти кроссовки с помощью тисненого логотипа на боковой ч</description>
+        <picture>https://superstep.ru/upload/iblock/2cc/dzn7wiixl3rydsbxzmzascgnc1e3901w/EA7X8X027XK05000175.jpg</picture>
+        <collectionId>man_krossovki</collectionId>
+        <collectionId>category_c</collectionId>
+      </offer>
       <offer id="5770" available="true">
         <custom_score>4</custom_score>
         <url>https://superstep.ru/product/EA7X8X027XK050_A120/</url>
@@ -26538,7 +26619,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="5793" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>9</custom_score>
         <url>https://superstep.ru/product/EA7X8Z042XK351_A120/</url>
         <name>Мужские кеды EA7 BASKED RETRO</name>
         <vendor>EA7</vendor>
@@ -26558,7 +26639,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="5794" available="true">
-        <custom_score>8</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/EA7X8Z042XK351_R236/</url>
         <name>Мужские кроссовки EA7 BASKED RETRO</name>
         <vendor>EA7</vendor>
@@ -27867,7 +27948,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6032" available="true">
-        <custom_score>14</custom_score>
+        <custom_score>15</custom_score>
         <url>https://superstep.ru/product/PL08849_008/</url>
         <name>Мужские ботинки Palladium PAMPA TRAVEL L+ WATERPROOF +</name>
         <vendor>Palladium</vendor>
@@ -27987,7 +28068,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6046" available="true">
-        <custom_score>56</custom_score>
+        <custom_score>55</custom_score>
         <url>https://superstep.ru/product/RB101542659_R00/</url>
         <name>Женская толстовка Reebok NATURAL DYE KNIT TWO TONE BACK VECTOR HOODIE</name>
         <vendor>Reebok</vendor>
@@ -28323,7 +28404,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6122" available="true">
-        <custom_score>21</custom_score>
+        <custom_score>22</custom_score>
         <url>https://superstep.ru/product/NF0A4R35_LOS1/</url>
         <name>Женская куртка The North Face Himalayan Insulated JKT</name>
         <vendor>The North Face</vendor>
@@ -28783,7 +28864,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6212" available="true">
-        <custom_score>28</custom_score>
+        <custom_score>27</custom_score>
         <url>https://superstep.ru/product/AN862418906_2/</url>
         <name>Женская куртка Anta FRISBEE ALLIANCE</name>
         <vendor>Anta</vendor>
@@ -28883,7 +28964,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6236" available="true">
-        <custom_score>15</custom_score>
+        <custom_score>16</custom_score>
         <url>https://superstep.ru/product/NFT0CLU7_LQ6/</url>
         <name>Женские ботинки The North Face BACK-TO-BERKELEY REDUX</name>
         <vendor>The North Face</vendor>
@@ -28983,7 +29064,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6258" available="true">
-        <custom_score>43</custom_score>
+        <custom_score>42</custom_score>
         <url>https://superstep.ru/product/PM384209_03/</url>
         <name>Женские кеды PUMA Mayze Classic</name>
         <vendor>PUMA</vendor>
@@ -29863,7 +29944,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6360" available="true">
-        <custom_score>19</custom_score>
+        <custom_score>18</custom_score>
         <url>https://superstep.ru/product/JW1207421_6350/</url>
         <name>Мужская куртка Jack Wolfskin Roemertor Jkt</name>
         <vendor>Jack Wolfskin</vendor>
@@ -29963,7 +30044,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6367" available="true">
-        <custom_score>42</custom_score>
+        <custom_score>41</custom_score>
         <url>https://superstep.ru/product/JW1710152_5062/</url>
         <name>Женская толстовка Jack Wolfskin Essential Hoody</name>
         <vendor>Jack Wolfskin</vendor>
@@ -30323,7 +30404,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6392" available="true">
-        <custom_score>27</custom_score>
+        <custom_score>26</custom_score>
         <url>https://superstep.ru/product/JW4042461_6000/</url>
         <name>Мужские ботинки Jack Wolfskin Vojo 3 Texapore Mid</name>
         <vendor>Jack Wolfskin</vendor>
@@ -30343,7 +30424,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="6393" available="true">
-        <custom_score>31</custom_score>
+        <custom_score>29</custom_score>
         <url>https://superstep.ru/product/JW4042461_6138/</url>
         <name>Мужские ботинки Jack Wolfskin Vojo 3 Texapore Mid</name>
         <vendor>Jack Wolfskin</vendor>
@@ -32343,7 +32424,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="6538" available="true">
-        <custom_score>26</custom_score>
+        <custom_score>25</custom_score>
         <url>https://superstep.ru/product/RB100033501_R00/</url>
         <name>Женские кроссовки Reebok CLUB C EXTRA</name>
         <vendor>Reebok</vendor>
@@ -32383,7 +32464,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6545" available="true">
-        <custom_score>12</custom_score>
+        <custom_score>11</custom_score>
         <url>https://superstep.ru/product/RB100074360_R00/</url>
         <name>Женские кроссовки Reebok CLASSIC LEATHER</name>
         <vendor>Reebok</vendor>
@@ -32443,7 +32524,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="6552" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>10</custom_score>
         <url>https://superstep.ru/product/RB100074741_R00/</url>
         <name>Кроссовки Reebok BB 4000 II MID</name>
         <vendor>Reebok</vendor>
@@ -32743,7 +32824,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6669" available="true">
-        <custom_score>39</custom_score>
+        <custom_score>38</custom_score>
         <url>https://superstep.ru/product/AN822417788_1/</url>
         <name>Женские кроссовки Anta TRAINER</name>
         <vendor>Anta</vendor>
@@ -33003,7 +33084,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="6713" available="true">
-        <custom_score>81</custom_score>
+        <custom_score>80</custom_score>
         <url>https://superstep.ru/product/DR501178559_C7240/</url>
         <name>Кроссовки diadora N902</name>
         <vendor>diadora</vendor>
@@ -35113,7 +35194,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="7002" available="true">
-        <custom_score>20</custom_score>
+        <custom_score>19</custom_score>
         <url>https://superstep.ru/product/AN822418040_1/</url>
         <name>Женские кеды Anta AOJIE</name>
         <vendor>Anta</vendor>
@@ -36730,7 +36811,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="7202" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>11</custom_score>
         <url>https://superstep.ru/product/AN822418041_5/</url>
         <name>Женские кеды Anta Concaveconvex</name>
         <vendor>Anta</vendor>
@@ -37230,7 +37311,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="7293" available="true">
-        <custom_score>173</custom_score>
+        <custom_score>172</custom_score>
         <url>https://superstep.ru/product/CKJ20J219141_YAF/</url>
         <name>Женская толстовка Calvin Klein MONOLOGO HOODIE</name>
         <vendor>Calvin Klein</vendor>
@@ -38889,7 +38970,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="7441" available="true">
-        <custom_score>100</custom_score>
+        <custom_score>102</custom_score>
         <url>https://superstep.ru/product/RB100008498_R00/</url>
         <name>Женские кроссовки Reebok CLASSIC LEATHER</name>
         <vendor>Reebok</vendor>
@@ -39049,7 +39130,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="7459" available="true">
-        <custom_score>47</custom_score>
+        <custom_score>46</custom_score>
         <url>https://superstep.ru/product/CTI033661_22JXX/</url>
         <name>Мужская толстовка Carhartt WIP Hooded Chase Sweatshirt</name>
         <vendor>Carhartt WIP</vendor>
@@ -39089,7 +39170,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="7461" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/CTI030547_00AXX/</url>
         <name>Мужская толстовка Carhartt WIP Hooded Carhartt Sweatshirt</name>
         <vendor>Carhartt WIP</vendor>
@@ -39309,7 +39390,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="7488" available="true">
-        <custom_score>28</custom_score>
+        <custom_score>29</custom_score>
         <url>https://superstep.ru/product/ADIM9407_R00/</url>
         <name>Мужская толстовка adidas TREFOIL HOODY</name>
         <vendor>adidas</vendor>
@@ -44582,7 +44663,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8349" available="true">
-        <custom_score>125</custom_score>
+        <custom_score>124</custom_score>
         <url>https://superstep.ru/product/748SMA0058_081/</url>
         <name>Мужские кроссовки Lacoste L003 2K24</name>
         <vendor>Lacoste</vendor>
@@ -45942,7 +46023,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8507" available="true">
-        <custom_score>51</custom_score>
+        <custom_score>52</custom_score>
         <url>https://superstep.ru/product/PM398216_02/</url>
         <name>Кроссовки PUMA RS-X</name>
         <vendor>PUMA</vendor>
@@ -46042,7 +46123,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8517" available="true">
-        <custom_score>20</custom_score>
+        <custom_score>19</custom_score>
         <url>https://superstep.ru/product/RB100204576_R00/</url>
         <name>Мужские кроссовки Reebok PREMIER ROAD PLUS VI</name>
         <vendor>Reebok</vendor>
@@ -46324,7 +46405,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8536" available="true">
-        <custom_score>505</custom_score>
+        <custom_score>504</custom_score>
         <url>https://superstep.ru/product/ADJI2060_R00/</url>
         <name>Кеды adidas GAZELLE INDOOR</name>
         <vendor>adidas</vendor>
@@ -46944,7 +47025,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8683" available="true">
-        <custom_score>23</custom_score>
+        <custom_score>22</custom_score>
         <url>https://superstep.ru/product/DK0A4XDB_BLK1/</url>
         <name>Мужская футболка Dickies SS MAPLETON TEE</name>
         <vendor>Dickies</vendor>
@@ -46964,7 +47045,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8684" available="true">
-        <custom_score>11</custom_score>
+        <custom_score>12</custom_score>
         <url>https://superstep.ru/product/DK0A4XDB_WHX1/</url>
         <name>Мужская футболка Dickies SS MAPLETON TEE</name>
         <vendor>Dickies</vendor>
@@ -48203,7 +48284,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8823" available="true">
-        <custom_score>13</custom_score>
+        <custom_score>12</custom_score>
         <url>https://superstep.ru/product/ADJH7397_R00/</url>
         <name>Женские кроссовки adidas SL 72</name>
         <vendor>adidas</vendor>
@@ -48243,7 +48324,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8825" available="true">
-        <custom_score>146</custom_score>
+        <custom_score>145</custom_score>
         <url>https://superstep.ru/product/GSFL7JYALEA10_BLACK/</url>
         <name>Женские ботинки GUESS JOYA</name>
         <vendor>GUESS</vendor>
@@ -48403,7 +48484,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8833" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/GSFL8VIBLEA12_WHIBR/</url>
         <name>Женские кроссовки GUESS VIBO</name>
         <vendor>GUESS</vendor>
@@ -48563,7 +48644,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8841" available="true">
-        <custom_score>107</custom_score>
+        <custom_score>105</custom_score>
         <url>https://superstep.ru/product/GSFLTFIOFAL10_BLACK/</url>
         <name>Женские ботинки GUESS FIONA</name>
         <vendor>GUESS</vendor>
@@ -48643,7 +48724,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8846" available="true">
-        <custom_score>94</custom_score>
+        <custom_score>93</custom_score>
         <url>https://superstep.ru/product/GSFLTPAMLEA10_BLACK/</url>
         <name>Женские ботинки GUESS PAMELA</name>
         <vendor>GUESS</vendor>
@@ -49003,7 +49084,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="8874" available="true">
-        <custom_score>19</custom_score>
+        <custom_score>20</custom_score>
         <url>https://superstep.ru/product/DR101177703_D1087/</url>
         <name>Кроссовки diadora RAPTOR MID</name>
         <vendor>diadora</vendor>
@@ -49305,7 +49386,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8901" available="true">
-        <custom_score>272</custom_score>
+        <custom_score>270</custom_score>
         <url>https://superstep.ru/product/HK1324_011/</url>
         <name>Ботинки HIKE JASPER</name>
         <vendor>HIKE</vendor>
@@ -49326,7 +49407,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8902" available="true">
-        <custom_score>64</custom_score>
+        <custom_score>63</custom_score>
         <url>https://superstep.ru/product/ADGW3019_R00/</url>
         <name>Кеды adidas HOOPS 3.0 MID</name>
         <vendor>adidas</vendor>
@@ -49346,7 +49427,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8903" available="true">
-        <custom_score>103</custom_score>
+        <custom_score>102</custom_score>
         <url>https://superstep.ru/product/ADGW3020_R00/</url>
         <name>Кеды adidas HOOPS 3.0 MID</name>
         <vendor>adidas</vendor>
@@ -49366,7 +49447,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8904" available="true">
-        <custom_score>77</custom_score>
+        <custom_score>76</custom_score>
         <url>https://superstep.ru/product/ADH03474_R00/</url>
         <name>Кеды adidas CAMPUS 00s</name>
         <vendor>adidas</vendor>
@@ -49403,6 +49484,26 @@
         <description>С 60х годов до наших дней любимые Кеды adidas Gazelle претерпели множество различных изменений. Эта современная версия возвращает их к их второму пришествию в 1991 году, когда мы могли встретить их в море футбольных фана</description>
         <picture>https://superstep.ru/upload/iblock/7a2/tsj81fz733061afwkjsbf1nq5qke65u2/ADIG4398R00.jpg</picture>
         <collectionId>woman_kedy</collectionId>
+        <collectionId>category_a</collectionId>
+      </offer>
+      <offer id="8907" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/ADIH5285_R00/</url>
+        <name>Мужские кеды adidas BREAK START MID WINTERIZED</name>
+        <vendor>adidas</vendor>
+        <model>BREAK START MID WINTERIZED</model>
+        <typePrefix>Мужские кеды</typePrefix>
+        <categoryId>78</categoryId>
+        <sales_notes>Скидка 60%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>5699.00</price>
+        <oldprice>14990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Коричневый</param>
+        <description>Когда температура понизится, надевай эти кеды adidas BREAK START MID WINTERIZED на шнуровке, чтобы сохранить тепло. Верх из синтетического нубука выдерживает непогоду, а подкладка из искусственного меха обеспечивает прия</description>
+        <picture>https://superstep.ru/upload/iblock/dcf/ufltdabnm6bgawaphv57f9726jk333qw/ADIH5285R00.jpg</picture>
+        <collectionId>man_kedy</collectionId>
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8908" available="true">
@@ -49466,7 +49567,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8918" available="true">
-        <custom_score>6</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/AS1203A289_113/</url>
         <name>Мужские кроссовки ASICS JAPAN S ST</name>
         <vendor>ASICS</vendor>
@@ -49526,7 +49627,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="8927" available="true">
-        <custom_score>16139</custom_score>
+        <custom_score>16140</custom_score>
         <url>https://superstep.ru/product/ADB75806_R00/</url>
         <name>Кеды adidas SAMBA OG</name>
         <vendor>adidas</vendor>
@@ -49586,7 +49687,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="8939" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>13</custom_score>
         <url>https://superstep.ru/product/RB100073886_R00/</url>
         <name>Женские ботинки Reebok EXOFIT HI PLUS RIPPLEBOOT</name>
         <vendor>Reebok</vendor>
@@ -50046,7 +50147,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9034" available="true">
-        <custom_score>70</custom_score>
+        <custom_score>69</custom_score>
         <url>https://superstep.ru/product/ADIH0163_R00/</url>
         <name>Кеды adidas HOOPS 3.0 MID WINTERIZED</name>
         <vendor>adidas</vendor>
@@ -50148,7 +50249,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9041" available="true">
-        <custom_score>7</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/AN812438805A_3/</url>
         <name>Мужские кроссовки Anta GUANJUN</name>
         <vendor>Anta</vendor>
@@ -51009,7 +51110,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9137" available="true">
-        <custom_score>41</custom_score>
+        <custom_score>39</custom_score>
         <url>https://superstep.ru/product/ADIH7975_R00/</url>
         <name>Мужские кеды adidas BREAK START MID</name>
         <vendor>adidas</vendor>
@@ -51149,7 +51250,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="9147" available="true">
-        <custom_score>61</custom_score>
+        <custom_score>60</custom_score>
         <url>https://superstep.ru/product/PL74439_008/</url>
         <name>Женские ботинки Palladium SHOCK LEATHER ZIP WARM</name>
         <vendor>Palladium</vendor>
@@ -51209,7 +51310,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="9151" available="true">
-        <custom_score>47</custom_score>
+        <custom_score>48</custom_score>
         <url>https://superstep.ru/product/PL94339_008/</url>
         <name>Женские ботинки Palladium PALLAFLEX CUFF WARM</name>
         <vendor>Palladium</vendor>
@@ -52089,7 +52190,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9224" available="true">
-        <custom_score>43</custom_score>
+        <custom_score>41</custom_score>
         <url>https://superstep.ru/product/BH1583_031/</url>
         <name>Мужская куртка Lacoste OUTERWEAR</name>
         <vendor>Lacoste</vendor>
@@ -52569,7 +52670,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9319" available="true">
-        <custom_score>20</custom_score>
+        <custom_score>26</custom_score>
         <url>https://superstep.ru/product/NF0A3C8D_5PO1/</url>
         <name>Мужская куртка The North Face 1996 RETRO NUPTSE JACKET</name>
         <vendor>The North Face</vendor>
@@ -52929,7 +53030,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9371" available="true">
-        <custom_score>1</custom_score>
+        <custom_score>2</custom_score>
         <url>https://superstep.ru/product/TB0A42UWW051_R00/</url>
         <name>Мужские ботинки Timberland Sprint Trekker Mid</name>
         <vendor>Timberland</vendor>
@@ -52949,7 +53050,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9372" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>9</custom_score>
         <url>https://superstep.ru/product/TB0A5VCVA581_R00/</url>
         <name>Мужские ботинки Timberland GREENSTRIDE MOTION 6</name>
         <vendor>Timberland</vendor>
@@ -52969,7 +53070,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="9373" available="true">
-        <custom_score>28</custom_score>
+        <custom_score>27</custom_score>
         <url>https://superstep.ru/product/TB0A6A147541_R00/</url>
         <name>Мужские ботинки Timberland Motion Scramble Low WaterProof</name>
         <vendor>Timberland</vendor>
@@ -52989,7 +53090,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9374" available="true">
-        <custom_score>18</custom_score>
+        <custom_score>19</custom_score>
         <url>https://superstep.ru/product/TB0A6A98Y551_R00/</url>
         <name>Мужские ботинки Timberland GREENSTRIDE MOTION 6</name>
         <vendor>Timberland</vendor>
@@ -53029,7 +53130,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9376" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/TB0A6CENW021_R00/</url>
         <name>Мужские ботинки Timberland Motion Scramble Low WaterProof</name>
         <vendor>Timberland</vendor>
@@ -53049,7 +53150,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9377" available="true">
-        <custom_score>7</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/TB0A6DD1EN51_R00/</url>
         <name>Мужские ботинки Timberland Motion Scramble Low WaterProof</name>
         <vendor>Timberland</vendor>
@@ -53067,6 +53168,27 @@
         <picture>https://superstep.ru/upload/iblock/ff9/i0t4ivj55f3t9m7guuv4ejhunlb3hvvz/TB0A6DD1EN51R00.jpg</picture>
         <collectionId>man_botinki</collectionId>
         <collectionId>category_b</collectionId>
+      </offer>
+      <offer id="9378" available="true">
+        <custom_score>2</custom_score>
+        <url>https://superstep.ru/product/TB1100730011_R00/</url>
+        <name>Мужские ботинки Timberland 6 Inch Premium Boot WATERPROOF</name>
+        <vendor>Timberland</vendor>
+        <model>6 Inch Premium Boot WATERPROOF</model>
+        <typePrefix>Мужские ботинки</typePrefix>
+        <categoryId>79</categoryId>
+        <sales_notes>Скидка 30%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>19590.00</price>
+        <oldprice>27990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Черный</param>
+        <description>Классический легендарный силуэт ботинок Timberland. Мягкая кожа отличает эту модель среди остальных в линейке бренда. Модель выполнена из премиального материала, и имеет водонепроницаемую конструкцию с герметичными швами</description>
+        <picture>https://superstep.ru/upload/iblock/66d/lu7tixanuv8sqw1y0omrboeomwb4bn0a/TB1100730011R00.jpg</picture>
+        <collectionId>man_botinki</collectionId>
+        <collectionId>odezhda_bs</collectionId>
+        <collectionId>category_a</collectionId>
       </offer>
       <offer id="9379" available="true">
         <custom_score>1</custom_score>
@@ -53107,26 +53229,6 @@
         <picture>https://superstep.ru/upload/iblock/7e0/kc2ca9ahass33qzq3wfhhrpgankmvnwg/TB1103617131R00.jpg</picture>
         <collectionId>woman_botinki</collectionId>
         <collectionId>odezhda_bs</collectionId>
-        <collectionId>category_a</collectionId>
-      </offer>
-      <offer id="9382" available="true">
-        <custom_score>1</custom_score>
-        <url>https://superstep.ru/product/TB18658A0011_R00/</url>
-        <name>Женские ботинки Timberland 6 Inch Premium Boot WATERPROOF</name>
-        <vendor>Timberland</vendor>
-        <model>6 Inch Premium Boot WATERPROOF</model>
-        <typePrefix>Женские ботинки</typePrefix>
-        <categoryId>79</categoryId>
-        <sales_notes>Скидка 30%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
-        <delivery>true</delivery>
-        <currencyId>RUB</currencyId>
-        <price>16790.00</price>
-        <oldprice>23990.00</oldprice>
-        <param name="Пол">Женский</param>
-        <param name="Цвет" unit="RU">Черный</param>
-        <description>Классический легендарный силуэт ботинок Timberland. Мягкая кожа отличает эту модель среди остальных в линейке бренда. Модель выполнена из премиального материала, и имеет водонепроницаемую конструкцию с герметичными швами</description>
-        <picture>https://superstep.ru/upload/iblock/b04/fotp67indazy7eekb3yq2jmz3gsrebnd/TB18658A0011R00.jpg</picture>
-        <collectionId>woman_botinki</collectionId>
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9384" available="true">
@@ -53190,7 +53292,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9387" available="true">
-        <custom_score>6</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/JPJL42692A_011/</url>
         <name>Женские ботинки Jeep BLASTER ZIP</name>
         <vendor>Jeep</vendor>
@@ -53350,7 +53452,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="9397" available="true">
-        <custom_score>23</custom_score>
+        <custom_score>22</custom_score>
         <url>https://superstep.ru/product/JPJM42152A_020/</url>
         <name>Мужские кроссовки Jeep CANYON TRAIL LOW</name>
         <vendor>Jeep</vendor>
@@ -53430,7 +53532,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="9403" available="true">
-        <custom_score>537</custom_score>
+        <custom_score>536</custom_score>
         <url>https://superstep.ru/product/ADID8067_R00/</url>
         <name>Кроссовки adidas NITEBALL</name>
         <vendor>adidas</vendor>
@@ -53491,7 +53593,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9408" available="true">
-        <custom_score>15</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/CTI029450_0D2XX/</url>
         <name>Мужская куртка Carhartt WIP Danville Jacket</name>
         <vendor>Carhartt WIP</vendor>
@@ -54231,6 +54333,26 @@
         <collectionId>man_sportivnye-shtany</collectionId>
         <collectionId>category_c</collectionId>
       </offer>
+      <offer id="9465" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/LB24FWESSMUKN_301/</url>
+        <name>Мужской свитер Les Benjamins SWEATER 301</name>
+        <vendor>Les Benjamins</vendor>
+        <model>SWEATER 301</model>
+        <typePrefix>Мужские свитеры</typePrefix>
+        <categoryId>98</categoryId>
+        <sales_notes>Скидка 50%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>5846.00</price>
+        <oldprice>12990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Бордовый</param>
+        <description>Les Benjamins  бренд, базирующийся в Стамбуле, городе, который разделяет Восток и Запад. Тем не менее, у Стамбула есть душа двоих. Это вдохновило Буньямина Айдына на его проекты и привлекло много внимания благодаря сочет</description>
+        <picture>https://superstep.ru/upload/iblock/ccf/vnxq6u0l5fkk4hhuvkgikw0hxfnrnhwc/LB24FWESSMUKN301.jpg</picture>
+        <collectionId>man_svitery</collectionId>
+        <collectionId>category_c</collectionId>
+      </offer>
       <offer id="9466" available="true">
         <custom_score>1</custom_score>
         <url>https://superstep.ru/product/LB24FWESSMUKN_302/</url>
@@ -54652,7 +54774,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9511" available="true">
-        <custom_score>5</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/ADIH5284_R00/</url>
         <name>Мужские кеды adidas BREAK START MID WINTERIZED</name>
         <vendor>adidas</vendor>
@@ -54672,7 +54794,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9515" available="true">
-        <custom_score>31</custom_score>
+        <custom_score>29</custom_score>
         <url>https://superstep.ru/product/HK1324_034/</url>
         <name>Ботинки Hike x SuperStep Jasper</name>
         <vendor>HIKE</vendor>
@@ -54693,7 +54815,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9516" available="true">
-        <custom_score>39</custom_score>
+        <custom_score>38</custom_score>
         <url>https://superstep.ru/product/HK1324_037/</url>
         <name>Ботинки Hike x SuperStep Jasper</name>
         <vendor>HIKE</vendor>
@@ -55055,7 +55177,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9561" available="true">
-        <custom_score>8</custom_score>
+        <custom_score>6</custom_score>
         <url>https://superstep.ru/product/DK0A866B_H861/</url>
         <name>Мужская футболка Dickies PLENTYWOOD TEE SS</name>
         <vendor>Dickies</vendor>
@@ -55254,7 +55376,7 @@
         <collectionId>man_tolstovki</collectionId>
       </offer>
       <offer id="9588" available="true">
-        <custom_score>15</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/VN000CVR_BLK1/</url>
         <name>Кеды Vans MTE Sk8-Hi DR WATERPROOF</name>
         <vendor>Vans</vendor>
@@ -55274,7 +55396,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="9589" available="true">
-        <custom_score>15</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/VN000CVSZ_AA1/</url>
         <name>Кеды Vans MTE Sk8-Hi GORE-TEX</name>
         <vendor>Vans</vendor>
@@ -55455,7 +55577,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9609" available="true">
-        <custom_score>12</custom_score>
+        <custom_score>11</custom_score>
         <url>https://superstep.ru/product/UN24SFMX_SYH/</url>
         <name>Мужская толстовка UNITED 4 SHERPA HALF ZIP HOODIE</name>
         <vendor>UNITED 4</vendor>
@@ -55615,7 +55737,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9632" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>1</custom_score>
         <url>https://superstep.ru/product/UNUZMIS_SYH/</url>
         <name>Мужская толстовка UNITED 4 COOL M FULL ZIP</name>
         <vendor>UNITED 4</vendor>
@@ -55695,7 +55817,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9653" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>11</custom_score>
         <url>https://superstep.ru/product/OB121800568_BLK/</url>
         <name>Мужская куртка OBEY BRUNSWICK PUFFER</name>
         <vendor>OBEY</vendor>
@@ -55916,7 +56038,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9688" available="true">
-        <custom_score>89</custom_score>
+        <custom_score>88</custom_score>
         <url>https://superstep.ru/product/LB24FWESSFUHD_303/</url>
         <name>Женская толстовка Les Benjamins HOODIE 303</name>
         <vendor>Les Benjamins</vendor>
@@ -56056,7 +56178,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9700" available="true">
-        <custom_score>23</custom_score>
+        <custom_score>22</custom_score>
         <url>https://superstep.ru/product/LB24FWESSMUBJ_301/</url>
         <name>Мужской бомбер Les Benjamins BOMBER JACKET 301</name>
         <vendor>Les Benjamins</vendor>
@@ -56716,7 +56838,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9815" available="true">
-        <custom_score>16</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/PTDRA_00299/</url>
         <name>Мужские кроссовки Premiata DRAKE</name>
         <vendor>Premiata</vendor>
@@ -56776,7 +56898,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="9857" available="true">
-        <custom_score>8</custom_score>
+        <custom_score>6</custom_score>
         <url>https://superstep.ru/product/PTMOE_06820/</url>
         <name>Мужские кроссовки Premiata MOERUN</name>
         <vendor>Premiata</vendor>
@@ -57559,7 +57681,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9924" available="true">
-        <custom_score>6</custom_score>
+        <custom_score>5</custom_score>
         <url>https://superstep.ru/product/MR399001926_ECR/</url>
         <name>Мужская футболка MARKET DUCK CAMO ARC T-SHIRT</name>
         <vendor>MARKET</vendor>
@@ -57739,7 +57861,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9933" available="true">
-        <custom_score>19</custom_score>
+        <custom_score>20</custom_score>
         <url>https://superstep.ru/product/MR399001963_WHT/</url>
         <name>Мужская футболка MARKET SMILEY MASKED T-SHIRT</name>
         <vendor>MARKET</vendor>
@@ -57899,7 +58021,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="9959" available="true">
-        <custom_score>43</custom_score>
+        <custom_score>44</custom_score>
         <url>https://superstep.ru/product/UN24WOLSC_TBC/</url>
         <name>Женская куртка UNITED 4 SHERPA TEDDY COAT</name>
         <vendor>UNITED 4</vendor>
@@ -57959,7 +58081,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="9966" available="true">
-        <custom_score>25</custom_score>
+        <custom_score>24</custom_score>
         <url>https://superstep.ru/product/UNU4WDJ_ANT/</url>
         <name>Мужская куртка UNITED 4 WASHED DENIM ZIP JACKET</name>
         <vendor>UNITED 4</vendor>
@@ -58099,7 +58221,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10005" available="true">
-        <custom_score>102</custom_score>
+        <custom_score>101</custom_score>
         <url>https://superstep.ru/product/LB24FWCLAMUJC_414/</url>
         <name>Мужской пуховик Les Benjamins LONG PUFFER JACKET 414</name>
         <vendor>Les Benjamins</vendor>
@@ -58399,7 +58521,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10037" available="true">
-        <custom_score>49</custom_score>
+        <custom_score>50</custom_score>
         <url>https://superstep.ru/product/UNU4DRGNH_ANT/</url>
         <name>Мужская толстовка UNITED 4 LIMITED EDITION DRAGON HOODIE</name>
         <vendor>UNITED 4</vendor>
@@ -58619,7 +58741,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10056" available="true">
-        <custom_score>37</custom_score>
+        <custom_score>35</custom_score>
         <url>https://superstep.ru/product/JW4049841_4287/</url>
         <name>Мужские ботинки Jack Wolfskin REFUGIO TEXAPORE MID M</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58739,7 +58861,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10062" available="true">
-        <custom_score>32</custom_score>
+        <custom_score>35</custom_score>
         <url>https://superstep.ru/product/JW4050871_6157/</url>
         <name>Женские ботинки Jack Wolfskin REFUGIO TEXAPORE MID W</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58759,7 +58881,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10063" available="true">
-        <custom_score>21</custom_score>
+        <custom_score>19</custom_score>
         <url>https://superstep.ru/product/JW4051261_6000/</url>
         <name>Мужские ботинки Jack Wolfskin WOODLAND 2 TEXAPORE MID M</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58797,6 +58919,26 @@
         <picture>https://superstep.ru/upload/iblock/d63/g7bgwwegzrxd6z00p7nzcawgtsr5u2cc/JW4053591A0030.jpg</picture>
         <collectionId>woman_botinki</collectionId>
         <collectionId>category_c</collectionId>
+      </offer>
+      <offer id="10065" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/JW4053611_6000/</url>
+        <name>Мужские ботинки Jack Wolfskin EVERQUEST TEXAPORE MID M</name>
+        <vendor>Jack Wolfskin</vendor>
+        <model>EVERQUEST TEXAPORE MID M</model>
+        <typePrefix>Мужские ботинки</typePrefix>
+        <categoryId>79</categoryId>
+        <sales_notes>Скидка 40%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>11890.00</price>
+        <oldprice>19980.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Черный</param>
+        <description>Магия скидок - цена станет ещё приятнее в корзине:)</description>
+        <picture>https://superstep.ru/upload/iblock/869/gmkmlgwgsd65enddku1bsma88t5scbzv/JW40536116000.jpg</picture>
+        <collectionId>man_botinki</collectionId>
+        <collectionId>category_a</collectionId>
       </offer>
       <offer id="10066" available="true">
         <custom_score>12</custom_score>
@@ -58839,7 +58981,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10068" available="true">
-        <custom_score>19</custom_score>
+        <custom_score>18</custom_score>
         <url>https://superstep.ru/product/JW4064281_6350/</url>
         <name>Мужские ботинки Jack Wolfskin CYROX TEXAPORE LOW M</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58859,7 +59001,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10069" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>10</custom_score>
         <url>https://superstep.ru/product/JW4064301_6350/</url>
         <name>Мужские ботинки Jack Wolfskin CYROX TEXAPORE MID M</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58879,7 +59021,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10070" available="true">
-        <custom_score>38</custom_score>
+        <custom_score>37</custom_score>
         <url>https://superstep.ru/product/JWA62070_6350/</url>
         <name>Мужские кроссовки Jack Wolfskin VOJO TOUR TEXAPORE LOW M</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58919,7 +59061,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10072" available="true">
-        <custom_score>38</custom_score>
+        <custom_score>37</custom_score>
         <url>https://superstep.ru/product/JWA62071_6350/</url>
         <name>Женские ботинки Jack Wolfskin VOJO TOUR TEXAPORE MID W</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58979,7 +59121,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10076" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>1</custom_score>
         <url>https://superstep.ru/product/JWA62073_6350/</url>
         <name>Женские ботинки Jack Wolfskin VOJO TOUR LT TEXAPORE MID W</name>
         <vendor>Jack Wolfskin</vendor>
@@ -58999,7 +59141,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10077" available="true">
-        <custom_score>7</custom_score>
+        <custom_score>6</custom_score>
         <url>https://superstep.ru/product/JWA62074_5719/</url>
         <name>Мужские ботинки Jack Wolfskin VOJO TOUR LT TEXAPORE MID M</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59019,7 +59161,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10078" available="true">
-        <custom_score>34</custom_score>
+        <custom_score>33</custom_score>
         <url>https://superstep.ru/product/JWA62074_6350/</url>
         <name>Мужские ботинки Jack Wolfskin VOJO TOUR LT TEXAPORE MID M</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59059,7 +59201,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10080" available="true">
-        <custom_score>12</custom_score>
+        <custom_score>11</custom_score>
         <url>https://superstep.ru/product/JW1107674_1010/</url>
         <name>Мужская парка Jack Wolfskin GLACIER CANYON PARKA</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59079,7 +59221,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10081" available="true">
-        <custom_score>34</custom_score>
+        <custom_score>29</custom_score>
         <url>https://superstep.ru/product/JW1107674_6000/</url>
         <name>Мужская парка Jack Wolfskin GLACIER CANYON PARKA</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59199,7 +59341,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10091" available="true">
-        <custom_score>17</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/JW1116121_6350/</url>
         <name>Женский пуховик Jack Wolfskin LUISENPLATZ COAT</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59219,7 +59361,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10093" available="true">
-        <custom_score>29</custom_score>
+        <custom_score>28</custom_score>
         <url>https://superstep.ru/product/JW1206971_4136/</url>
         <name>Женский пуховик Jack Wolfskin MARIENPLATZ COAT</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59239,7 +59381,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10094" available="true">
-        <custom_score>47</custom_score>
+        <custom_score>46</custom_score>
         <url>https://superstep.ru/product/JW1206971_6350/</url>
         <name>Женский пуховик Jack Wolfskin MARIENPLATZ COAT</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59259,7 +59401,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10095" available="true">
-        <custom_score>54</custom_score>
+        <custom_score>53</custom_score>
         <url>https://superstep.ru/product/JW1207421_4136/</url>
         <name>Мужская куртка Jack Wolfskin ROEMERTOR JKT</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59319,7 +59461,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10098" available="true">
-        <custom_score>16</custom_score>
+        <custom_score>15</custom_score>
         <url>https://superstep.ru/product/JW1207431_C0413/</url>
         <name>Мужская куртка Jack Wolfskin COLONIUS JKT</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59339,7 +59481,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10099" available="true">
-        <custom_score>57</custom_score>
+        <custom_score>55</custom_score>
         <url>https://superstep.ru/product/JW1207471_6350/</url>
         <name>Женский пуховик Jack Wolfskin LENAUPLATZ COAT</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59359,7 +59501,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10100" available="true">
-        <custom_score>34</custom_score>
+        <custom_score>33</custom_score>
         <url>https://superstep.ru/product/JW1207471_A0029/</url>
         <name>Женский пуховик Jack Wolfskin LENAUPLATZ COAT</name>
         <vendor>Jack Wolfskin</vendor>
@@ -59539,7 +59681,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="10125" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/LB24FWCLAFUJC_423/</url>
         <name>Женская куртка Les Benjamins SHORT PUFFER JACKET 423</name>
         <vendor>Les Benjamins</vendor>
@@ -59799,7 +59941,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10142" available="true">
-        <custom_score>15</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/DM25637_001/</url>
         <name>Женские ботинки Dr. Martens Jadon FL Black Pisa and Natural Em Toby</name>
         <vendor>Dr. Martens</vendor>
@@ -59820,7 +59962,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="10143" available="true">
-        <custom_score>43</custom_score>
+        <custom_score>38</custom_score>
         <url>https://superstep.ru/product/DM26203_001/</url>
         <name>Женские ботинки Dr. Martens 101 Bex Black Smooth</name>
         <vendor>Dr. Martens</vendor>
@@ -59841,7 +59983,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="10144" available="true">
-        <custom_score>22</custom_score>
+        <custom_score>20</custom_score>
         <url>https://superstep.ru/product/DM32103_001/</url>
         <name>Мужские ботинки Dr. Martens Combs Tech WX</name>
         <vendor>Dr. Martens</vendor>
@@ -59941,7 +60083,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10190" available="true">
-        <custom_score>8</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/BH2435_35K/</url>
         <name>Мужская куртка Lacoste Утеплённая парка с капюшоном</name>
         <vendor>Lacoste</vendor>
@@ -60080,7 +60222,7 @@
         <collectionId>woman_kurtki</collectionId>
       </offer>
       <offer id="10203" available="true">
-        <custom_score>230</custom_score>
+        <custom_score>228</custom_score>
         <url>https://superstep.ru/product/BF3522_031/</url>
         <name>Женский Lacoste Длинный пуховик  с капюшоном</name>
         <vendor>Lacoste</vendor>
@@ -60140,7 +60282,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10208" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/BH2526_L7A/</url>
         <name>Мужская куртка Lacoste Стёганый пуховик с капюшоном</name>
         <vendor>Lacoste</vendor>
@@ -60300,7 +60442,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10230" available="true">
-        <custom_score>43</custom_score>
+        <custom_score>45</custom_score>
         <url>https://superstep.ru/product/SH2526_031/</url>
         <name>Мужская Lacoste Толстовка с капюшоном</name>
         <vendor>Lacoste</vendor>
@@ -60520,7 +60662,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10250" available="true">
-        <custom_score>164</custom_score>
+        <custom_score>166</custom_score>
         <url>https://superstep.ru/product/XH2724_70V/</url>
         <name>Lacoste Спортивные штаны</name>
         <vendor>Lacoste</vendor>
@@ -61380,7 +61522,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10423" available="true">
-        <custom_score>28</custom_score>
+        <custom_score>27</custom_score>
         <url>https://superstep.ru/product/749SFA0007_UH1/</url>
         <name>Женские кроссовки Lacoste L003 NEO SHOT</name>
         <vendor>Lacoste</vendor>
@@ -61420,7 +61562,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10426" available="true">
-        <custom_score>79</custom_score>
+        <custom_score>78</custom_score>
         <url>https://superstep.ru/product/749SFA0025_1R5/</url>
         <name>Женские кроссовки Lacoste STORM 96 2K</name>
         <vendor>Lacoste</vendor>
@@ -61440,7 +61582,7 @@
         <collectionId>category_a</collectionId>
       </offer>
       <offer id="10428" available="true">
-        <custom_score>63</custom_score>
+        <custom_score>62</custom_score>
         <url>https://superstep.ru/product/749SMA0002_1Y5/</url>
         <name>Мужские кроссовки Lacoste ELITE ACTIVE</name>
         <vendor>Lacoste</vendor>
@@ -61560,7 +61702,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="10435" available="true">
-        <custom_score>356</custom_score>
+        <custom_score>354</custom_score>
         <url>https://superstep.ru/product/CV166800C_R00/</url>
         <name>Кеды Converse Run Star Hike</name>
         <vendor>Converse</vendor>
@@ -61881,7 +62023,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="10464" available="true">
-        <custom_score>103</custom_score>
+        <custom_score>104</custom_score>
         <url>https://superstep.ru/product/CV168816C_R00/</url>
         <name>Кеды Converse Run Star Hike Low</name>
         <vendor>Converse</vendor>
@@ -62678,6 +62820,26 @@
         <picture>https://superstep.ru/upload/iblock/3a4/0vujsvvzyda5t4wxal4cxwjq5x273iql/749CMA0017454.jpg</picture>
         <collectionId>man_kedy</collectionId>
         <collectionId>category_a</collectionId>
+      </offer>
+      <offer id="10511" available="true">
+        <custom_score>3</custom_score>
+        <url>https://superstep.ru/product/749SFA0002_1T3/</url>
+        <name>Женские кроссовки Lacoste ELITE ACTIVE</name>
+        <vendor>Lacoste</vendor>
+        <model>ELITE ACTIVE</model>
+        <typePrefix>Женские кроссовки</typePrefix>
+        <categoryId>77</categoryId>
+        <sales_notes>Скидка 70%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>7194.00</price>
+        <oldprice>23980.00</oldprice>
+        <param name="Пол">Женский</param>
+        <param name="Цвет" unit="RU">Серый</param>
+        <description>Износостойкие кроссовки в стиле 70х из винтажного нейлона. Новый, инновационный взгляд на Elite Active, вдохновленный бегом, созданный для городской жизни. Высокотехнологичные стельки Ortholite с антимикробным покрытием,</description>
+        <picture>https://superstep.ru/upload/iblock/95e/t5ydh7unf3pdxl3fyjsfkqdw2t949j3r/749SFA00021T3.jpg</picture>
+        <collectionId>woman_krossovki</collectionId>
+        <collectionId>category_b</collectionId>
       </offer>
       <offer id="10512" available="true">
         <custom_score>22</custom_score>
@@ -64577,7 +64739,7 @@
         <collectionId>woman_kedy</collectionId>
       </offer>
       <offer id="10894" available="true">
-        <custom_score>8</custom_score>
+        <custom_score>10</custom_score>
         <url>https://superstep.ru/product/VN0A7Q5E_BA21/</url>
         <name>Женские кеды Vans UA Old Skool Overt CC</name>
         <vendor>Vans</vendor>
@@ -66668,7 +66830,7 @@
         <collectionId>man_kepki</collectionId>
       </offer>
       <offer id="11134" available="true">
-        <custom_score>1</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/UNUEU4C_KRM/</url>
         <name>Кепка UNITED 4 4 CAP</name>
         <vendor>UNITED 4</vendor>
@@ -67520,7 +67682,7 @@
         <collectionId>woman_futbolki</collectionId>
       </offer>
       <offer id="11228" available="true">
-        <custom_score>3</custom_score>
+        <custom_score>4</custom_score>
         <url>https://superstep.ru/product/NF0A4M7W_JK31/</url>
         <name>Мужская толстовка The North Face STANDARD CREW</name>
         <vendor>The North Face</vendor>
@@ -69535,7 +69697,7 @@
         <collectionId>man_krossovki</collectionId>
       </offer>
       <offer id="11447" available="true">
-        <custom_score>3</custom_score>
+        <custom_score>2</custom_score>
         <url>https://superstep.ru/product/DR101180252_C7406/</url>
         <name>Мужские кроссовки diadora MYTHOS BLUSHIELD VOLO 4 HIP</name>
         <vendor>diadora</vendor>
@@ -69895,7 +70057,7 @@
         <collectionId>woman_krossovki</collectionId>
       </offer>
       <offer id="11503" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/ETW414E20_01/</url>
         <name>Женские кеды Etonic THE DREAM LOW</name>
         <vendor>Etonic</vendor>
@@ -69952,7 +70114,7 @@
         <collectionId>woman_kedy</collectionId>
       </offer>
       <offer id="11506" available="true">
-        <custom_score>35</custom_score>
+        <custom_score>34</custom_score>
         <url>https://superstep.ru/product/ETW414E31_03/</url>
         <name>Женские кеды Etonic BASKET CVS</name>
         <vendor>Etonic</vendor>
@@ -71463,7 +71625,7 @@
         <collectionId>man_bryuki</collectionId>
       </offer>
       <offer id="11670" available="true">
-        <custom_score>45</custom_score>
+        <custom_score>44</custom_score>
         <url>https://superstep.ru/product/OB142020229_LTA/</url>
         <name>Брюки OBEY HARDWORK RIPSTOP CARGO PANT</name>
         <vendor>OBEY</vendor>
@@ -71654,7 +71816,7 @@
         <collectionId>man_krossovki</collectionId>
       </offer>
       <offer id="11684" available="true">
-        <custom_score>55</custom_score>
+        <custom_score>54</custom_score>
         <url>https://superstep.ru/product/AN812418840_4/</url>
         <name>Мужские кроссовки Anta Fashion Worship 5.0</name>
         <vendor>Anta</vendor>
@@ -71749,7 +71911,7 @@
         <collectionId>woman_bryuki</collectionId>
       </offer>
       <offer id="11695" available="true">
-        <custom_score>30</custom_score>
+        <custom_score>32</custom_score>
         <url>https://superstep.ru/product/TB0A5Q13EM31_R00/</url>
         <name>Женские кроссовки Timberland Adley Way</name>
         <vendor>Timberland</vendor>
@@ -72262,7 +72424,7 @@
         <collectionId>woman_futbolki</collectionId>
       </offer>
       <offer id="11756" available="true">
-        <custom_score>46</custom_score>
+        <custom_score>45</custom_score>
         <url>https://superstep.ru/product/CKJ20J220253_BEH/</url>
         <name>Женская футболка Calvin Klein CORE INSTIT LOGO SLI</name>
         <vendor>Calvin Klein</vendor>
@@ -72908,7 +73070,7 @@
         <collectionId>woman_futbolki</collectionId>
       </offer>
       <offer id="11811" available="true">
-        <custom_score>31</custom_score>
+        <custom_score>30</custom_score>
         <url>https://superstep.ru/product/VN000GGG_Y281/</url>
         <name>Мужская футболка MN VANS CLASSIC</name>
         <vendor>Vans</vendor>
@@ -74391,7 +74553,7 @@
         <collectionId>woman_sandalii</collectionId>
       </offer>
       <offer id="11951" available="true">
-        <custom_score>18</custom_score>
+        <custom_score>17</custom_score>
         <url>https://superstep.ru/product/TB0A5USML771_R00/</url>
         <name>Женские сандалии Timberland Adley Way Sandal</name>
         <vendor>Timberland</vendor>
@@ -75699,7 +75861,7 @@
         <collectionId>man_tolstovki</collectionId>
       </offer>
       <offer id="12084" available="true">
-        <custom_score>79</custom_score>
+        <custom_score>78</custom_score>
         <url>https://superstep.ru/product/KKKM2410181_R00/</url>
         <name>Мужские брюки Karl Kani OG WASHED BAGGY WORKWEAR PANTS</name>
         <vendor>Karl Kani</vendor>
@@ -77789,7 +77951,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="61606" available="true">
-        <custom_score>41</custom_score>
+        <custom_score>40</custom_score>
         <url>https://superstep.ru/product/SH9839_031/</url>
         <name>Мужская толстовка Lacoste SWEATSHIRT</name>
         <vendor>Lacoste</vendor>
@@ -85046,7 +85208,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="62283" available="true">
-        <custom_score>77</custom_score>
+        <custom_score>81</custom_score>
         <url>https://superstep.ru/product/XH9710_BMY/</url>
         <name>Мужские спортивные штаны Lacoste SWEATPANTS</name>
         <vendor>Lacoste</vendor>
@@ -87063,7 +87225,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68371" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>1</custom_score>
         <url>https://superstep.ru/product/5H3389_W64/</url>
         <name>Мужское нижнее белье Lacoste UNDERWEAR</name>
         <vendor>Lacoste</vendor>
@@ -87299,7 +87461,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68435" available="true">
-        <custom_score>45</custom_score>
+        <custom_score>50</custom_score>
         <url>https://superstep.ru/product/RK0440_240/</url>
         <name>Кепка CAP LACOSTE</name>
         <vendor>Lacoste</vendor>
@@ -87479,7 +87641,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68458" available="true">
-        <custom_score>32</custom_score>
+        <custom_score>31</custom_score>
         <url>https://superstep.ru/product/UN2019_BYK/</url>
         <name>Носки UNITED</name>
         <vendor>UNITED</vendor>
@@ -87539,7 +87701,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68463" available="true">
-        <custom_score>19</custom_score>
+        <custom_score>21</custom_score>
         <url>https://superstep.ru/product/UN2030_BYK/</url>
         <name>Женские Носки UNITED</name>
         <vendor>UNITED</vendor>
@@ -87619,7 +87781,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68470" available="true">
-        <custom_score>139</custom_score>
+        <custom_score>138</custom_score>
         <url>https://superstep.ru/product/UN3020_YBS/</url>
         <name>Мужские Носки UNITED</name>
         <vendor>UNITED</vendor>
@@ -87699,7 +87861,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68475" available="true">
-        <custom_score>292</custom_score>
+        <custom_score>290</custom_score>
         <url>https://superstep.ru/product/UN3029_LTS/</url>
         <name>Женские Носки UNITED</name>
         <vendor>UNITED</vendor>
@@ -87739,7 +87901,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68490" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>1</custom_score>
         <url>https://superstep.ru/product/GB91645_20/</url>
         <name>Кепка Goorin brothers FREEDOM</name>
         <vendor>Goorin brothers</vendor>
@@ -88558,7 +88720,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68602" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>10</custom_score>
         <url>https://superstep.ru/product/DK0A4XFA_BLK1/</url>
         <name>Сумка Dickies ICON TOTE BAG</name>
         <vendor>Dickies</vendor>
@@ -88757,7 +88919,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68624" available="true">
-        <custom_score>881</custom_score>
+        <custom_score>880</custom_score>
         <url>https://superstep.ru/product/RA4183_Z92/</url>
         <name>Носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -89355,7 +89517,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68759" available="true">
-        <custom_score>40</custom_score>
+        <custom_score>39</custom_score>
         <url>https://superstep.ru/product/CK0000D1617A_0PP/</url>
         <name>Женское нижнее белье Calvin Klein Thong  Carousel</name>
         <vendor>Calvin Klein</vendor>
@@ -89635,7 +89797,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68776" available="true">
-        <custom_score>5</custom_score>
+        <custom_score>4</custom_score>
         <url>https://superstep.ru/product/CK0000U2664G_XWB/</url>
         <name>Мужское нижнее белье Calvin Klein 3 Pack Low Rise Trunks</name>
         <vendor>Calvin Klein</vendor>
@@ -90053,7 +90215,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68833" available="true">
-        <custom_score>159</custom_score>
+        <custom_score>158</custom_score>
         <url>https://superstep.ru/product/TMUW0UW02829_0R7/</url>
         <name>Женское нижнее белье Tommy Hilfiger 3P THONG</name>
         <vendor>Tommy Hilfiger</vendor>
@@ -90253,7 +90415,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68866" available="true">
-        <custom_score>379</custom_score>
+        <custom_score>378</custom_score>
         <url>https://superstep.ru/product/U42002_BVS/</url>
         <name>Носки UNITED 4 SOCKS DOUBLE</name>
         <vendor>UNITED 4</vendor>
@@ -90533,7 +90695,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68880" available="true">
-        <custom_score>169</custom_score>
+        <custom_score>168</custom_score>
         <url>https://superstep.ru/product/U4J211_PVM/</url>
         <name>Носки UNITED SOCKS DOUBLE</name>
         <vendor>UNITED</vendor>
@@ -90913,7 +91075,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68917" available="true">
-        <custom_score>729</custom_score>
+        <custom_score>730</custom_score>
         <url>https://superstep.ru/product/RA0716_031/</url>
         <name>Носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -91393,7 +91555,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68967" available="true">
-        <custom_score>32</custom_score>
+        <custom_score>31</custom_score>
         <url>https://superstep.ru/product/CK0000F3785E_2NT/</url>
         <name>Женское нижнее белье Calvin Klein Bralette  Modern Cotton</name>
         <vendor>Calvin Klein</vendor>
@@ -91773,7 +91935,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68988" available="true">
-        <custom_score>28</custom_score>
+        <custom_score>29</custom_score>
         <url>https://superstep.ru/product/TM1U87903841_004/</url>
         <name>Мужское нижнее белье Tommy Hilfiger 3P LR TRUNK</name>
         <vendor>Tommy Hilfiger</vendor>
@@ -91853,7 +92015,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="68992" available="true">
-        <custom_score>48</custom_score>
+        <custom_score>47</custom_score>
         <url>https://superstep.ru/product/TMUW0UW02828_0WS/</url>
         <name>Женское нижнее белье Tommy Hilfiger 3P BIKINI</name>
         <vendor>Tommy Hilfiger</vendor>
@@ -92091,6 +92253,46 @@
         <collectionId>man_shorty</collectionId>
         <collectionId>category_c</collectionId>
       </offer>
+      <offer id="69021" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/U42003_AVH/</url>
+        <name>Носки UNITED SOCKS DOUBLE</name>
+        <vendor>UNITED</vendor>
+        <model>SOCKS DOUBLE</model>
+        <typePrefix>Мужские носки</typePrefix>
+        <categoryId>166</categoryId>
+        <sales_notes>Скидка 70%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>290.00</price>
+        <oldprice>990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Разноцветный</param>
+        <description>Стилёвые носки для ежедневного пользования, в которых ты испытаешь поистине домашний комфорт, куда бы ни отправился. Магия скидок - цена станет ещё приятнее в корзине:)</description>
+        <picture>https://superstep.ru/upload/iblock/bb0/4jcbggult591e0wp7fd2adjm3de0dmzf/U42003AVH.jpg</picture>
+        <collectionId>man_noski</collectionId>
+        <collectionId>category_c</collectionId>
+      </offer>
+      <offer id="69023" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/UN2007_BLY/</url>
+        <name>Носки UNITED 4 SOCKS DOUBLE</name>
+        <vendor>UNITED 4</vendor>
+        <model>SOCKS DOUBLE</model>
+        <typePrefix>Мужские носки</typePrefix>
+        <categoryId>166</categoryId>
+        <sales_notes>Скидка 70%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>590.00</price>
+        <oldprice>1990.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Разноцветный</param>
+        <description>Стилёвые носки для ежедневного пользования, в которых ты испытаешь поистине домашний комфорт, куда бы ни отправился. Магия скидок - цена станет ещё приятнее в корзине:)</description>
+        <picture>https://superstep.ru/upload/iblock/ae4/9lit143dgj0u1hr3r4a5azv2x5gjucmp/UN2007BLY.jpg</picture>
+        <collectionId>man_noski</collectionId>
+        <collectionId>category_c</collectionId>
+      </offer>
       <offer id="69024" available="true">
         <custom_score>10</custom_score>
         <url>https://superstep.ru/product/U4B310_BSG/</url>
@@ -92172,7 +92374,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69038" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/U42204_BVK/</url>
         <name>Носки UNITED SOCKS DOUBLE</name>
         <vendor>UNITED</vendor>
@@ -92492,7 +92694,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69057" available="true">
-        <custom_score>21</custom_score>
+        <custom_score>20</custom_score>
         <url>https://superstep.ru/product/UN3022_SMM/</url>
         <name>Носки UNITED SOCKS TRIPLE</name>
         <vendor>UNITED</vendor>
@@ -92512,7 +92714,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69058" available="true">
-        <custom_score>309</custom_score>
+        <custom_score>307</custom_score>
         <url>https://superstep.ru/product/U42102_SVA/</url>
         <name>Носки UNITED 4 SOCKS DOUBLE</name>
         <vendor>UNITED 4</vendor>
@@ -93684,7 +93886,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69184" available="true">
-        <custom_score>66</custom_score>
+        <custom_score>63</custom_score>
         <url>https://superstep.ru/product/UN2006_BMK/</url>
         <name>Носки UNITED 4 SOCKS DOUBLE</name>
         <vendor>UNITED 4</vendor>
@@ -93724,7 +93926,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69187" available="true">
-        <custom_score>262</custom_score>
+        <custom_score>260</custom_score>
         <url>https://superstep.ru/product/UN2021_PYM/</url>
         <name>Носки UNITED 4 SOCKS DOUBLE</name>
         <vendor>UNITED 4</vendor>
@@ -95003,7 +95205,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69298" available="true">
-        <custom_score>35</custom_score>
+        <custom_score>34</custom_score>
         <url>https://superstep.ru/product/DK0A4XDU_BLK1/</url>
         <name>Мужские брюки Dickies MILLERVILLE</name>
         <vendor>Dickies</vendor>
@@ -95103,7 +95305,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69305" available="true">
-        <custom_score>32</custom_score>
+        <custom_score>33</custom_score>
         <url>https://superstep.ru/product/DK0A4YSE_KHK1/</url>
         <name>Женские брюки Dickies WIDE LEG PANT</name>
         <vendor>Dickies</vendor>
@@ -95822,7 +96024,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="69418" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>2</custom_score>
         <url>https://superstep.ru/product/DK0A4X8Q_BLK1/</url>
         <name>Мужская сумка Dickies BLANCHARD</name>
         <vendor>Dickies</vendor>
@@ -97080,7 +97282,7 @@
         <collectionId>man_dzhinsy</collectionId>
       </offer>
       <offer id="69551" available="true">
-        <custom_score>54</custom_score>
+        <custom_score>53</custom_score>
         <url>https://superstep.ru/product/HF2568_MKU/</url>
         <name>Женские Lacoste Прямые джинсы с высокой талией</name>
         <vendor>Lacoste</vendor>
@@ -97199,7 +97401,7 @@
         <collectionId>man_dzhinsy</collectionId>
       </offer>
       <offer id="69571" available="true">
-        <custom_score>64</custom_score>
+        <custom_score>63</custom_score>
         <url>https://superstep.ru/product/GH0286_CUN/</url>
         <name>Мужские шорты Lacoste SHORTS</name>
         <vendor>Lacoste</vendor>
@@ -97919,7 +98121,7 @@
         <collectionId>category_b</collectionId>
       </offer>
       <offer id="69646" available="true">
-        <custom_score>1666</custom_score>
+        <custom_score>1665</custom_score>
         <url>https://superstep.ru/product/RA2917_Z92/</url>
         <name>Носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -98199,7 +98401,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69680" available="true">
-        <custom_score>332</custom_score>
+        <custom_score>330</custom_score>
         <url>https://superstep.ru/product/RA2432_32B/</url>
         <name>Носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -98879,7 +99081,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69722" available="true">
-        <custom_score>78</custom_score>
+        <custom_score>76</custom_score>
         <url>https://superstep.ru/product/GF0261_HD9/</url>
         <name>Женские шорты Lacoste SHORTS</name>
         <vendor>Lacoste</vendor>
@@ -98978,7 +99180,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="69728" available="true">
-        <custom_score>436</custom_score>
+        <custom_score>435</custom_score>
         <url>https://superstep.ru/product/RA7872_001/</url>
         <name>Носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -102234,7 +102436,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="74407" available="true">
-        <custom_score>63</custom_score>
+        <custom_score>62</custom_score>
         <url>https://superstep.ru/product/TH0506R_BMY/</url>
         <name>Мужская футболка Lacoste T-SHIRT</name>
         <vendor>Lacoste</vendor>
@@ -102294,7 +102496,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="74414" available="true">
-        <custom_score>156</custom_score>
+        <custom_score>157</custom_score>
         <url>https://superstep.ru/product/TH2745_001/</url>
         <name>Футболка Lacoste T-SHIRT</name>
         <vendor>Lacoste</vendor>
@@ -104332,7 +104534,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="82334" available="true">
-        <custom_score>7</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/750SMA0080_2J9/</url>
         <name>Мужские кроссовки Lacoste ELITE ACTIVE</name>
         <vendor>Lacoste</vendor>
@@ -104471,7 +104673,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="83810" available="true">
-        <custom_score>9</custom_score>
+        <custom_score>8</custom_score>
         <url>https://superstep.ru/product/CTI032260_1YF02/</url>
         <name>Женские брюки Carhartt WIP W' Jet Cargo Pant</name>
         <vendor>Carhartt WIP</vendor>
@@ -105125,7 +105327,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="84137" available="true">
-        <custom_score>46</custom_score>
+        <custom_score>45</custom_score>
         <url>https://superstep.ru/product/UN3004_BGS/</url>
         <name>Женские носки UNITED 4 SOCKS</name>
         <vendor>UNITED 4</vendor>
@@ -105519,6 +105721,26 @@
         <param name="Цвет" unit="RU">Голубой</param>
         <description/>
         <picture>https://superstep.ru/upload/iblock/e03/yfoz8jo2ojkwab9cwpdfdc57qjihp7ic/XH9624TJ2G.jpg</picture>
+        <collectionId>man_sportivnye-shtany</collectionId>
+        <collectionId>category_c</collectionId>
+      </offer>
+      <offer id="85229" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/XH9803_031/</url>
+        <name>Мужские спортивные штаны Lacoste TRACKSUIT TROUSERS</name>
+        <vendor>Lacoste</vendor>
+        <model>TRACKSUIT TROUSERS</model>
+        <typePrefix>Мужские спортивные штаны</typePrefix>
+        <categoryId>96</categoryId>
+        <sales_notes>Скидка 30%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>11886.00</price>
+        <oldprice>16980.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Черный</param>
+        <description>Мягкий удобный трикотаж, свободный крой и оригинальные детали сделают эти штаны любимыми в твоем гардеробе.</description>
+        <picture>https://superstep.ru/upload/iblock/6ea/pc063e2of6g0ee0t443s82ml6z7buzpj/XH9803031.jpg</picture>
         <collectionId>man_sportivnye-shtany</collectionId>
         <collectionId>category_c</collectionId>
       </offer>
@@ -107213,7 +107435,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="89045" available="true">
-        <custom_score>88</custom_score>
+        <custom_score>87</custom_score>
         <url>https://superstep.ru/product/RB0001_YZP/</url>
         <name>Шапка Lacoste Classic wool</name>
         <vendor>Lacoste</vendor>
@@ -108740,7 +108962,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="91580" available="true">
-        <custom_score>28</custom_score>
+        <custom_score>27</custom_score>
         <url>https://superstep.ru/product/RA4182_TYA/</url>
         <name>Мужские носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -111905,7 +112127,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="96815" available="true">
-        <custom_score>11</custom_score>
+        <custom_score>10</custom_score>
         <url>https://superstep.ru/product/PL78571_297/</url>
         <name>Кеды Palladium PALLA ACE LOW SUPPLY</name>
         <vendor>Palladium</vendor>
@@ -111965,7 +112187,7 @@
         <collectionId>category_c</collectionId>
       </offer>
       <offer id="96839" available="true">
-        <custom_score>25</custom_score>
+        <custom_score>24</custom_score>
         <url>https://superstep.ru/product/CV171545C_R00/</url>
         <name>Кеды Converse RUN STAR MOTION</name>
         <vendor>Converse</vendor>
@@ -113951,7 +114173,7 @@
         <collectionId>man_krossovki</collectionId>
       </offer>
       <offer id="100562" available="true">
-        <custom_score>53</custom_score>
+        <custom_score>52</custom_score>
         <url>https://superstep.ru/product/PM404328_02/</url>
         <name>Женские кроссовки PUMA RS-25 Vibrant</name>
         <vendor>PUMA</vendor>
@@ -117199,7 +117421,7 @@
         <collectionId>woman_futbolki</collectionId>
       </offer>
       <offer id="107836" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/PM634600_64/</url>
         <name>Женская футболка PUMA DARE TO</name>
         <vendor>PUMA</vendor>
@@ -129455,7 +129677,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_kedy</collectionId>
       </offer>
       <offer id="116323" available="true">
-        <custom_score>80</custom_score>
+        <custom_score>79</custom_score>
         <url>https://superstep.ru/product/CKYW0YW00747_BDS/</url>
         <name>Женские мюли Calvin Klein HOME SLIPPER WN</name>
         <vendor>Calvin Klein</vendor>
@@ -129492,7 +129714,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_botinki</collectionId>
       </offer>
       <offer id="116329" available="true">
-        <custom_score>291</custom_score>
+        <custom_score>290</custom_score>
         <url>https://superstep.ru/product/CKYW0YW01110_BEH/</url>
         <name>Женские ботинки Calvin Klein FLATFORM LACE UP BOO</name>
         <vendor>Calvin Klein</vendor>
@@ -129529,7 +129751,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_botinki</collectionId>
       </offer>
       <offer id="116335" available="true">
-        <custom_score>224</custom_score>
+        <custom_score>215</custom_score>
         <url>https://superstep.ru/product/CKYW0YW01248_0GT/</url>
         <name>Женские ботинки Calvin Klein HOME ANKE SLIPPER</name>
         <vendor>Calvin Klein</vendor>
@@ -132737,7 +132959,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_svitery</collectionId>
       </offer>
       <offer id="130030" available="true">
-        <custom_score>19</custom_score>
+        <custom_score>21</custom_score>
         <url>https://superstep.ru/product/BF0506R_031/</url>
         <name>Женское пальто Lacoste PARKA</name>
         <vendor>Lacoste</vendor>
@@ -135430,7 +135652,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_noski</collectionId>
       </offer>
       <offer id="133885" available="true">
-        <custom_score>456</custom_score>
+        <custom_score>454</custom_score>
         <url>https://superstep.ru/product/RA0833_001/</url>
         <name>Носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -137592,7 +137814,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_lofery</collectionId>
       </offer>
       <offer id="137785" available="true">
-        <custom_score>46</custom_score>
+        <custom_score>45</custom_score>
         <url>https://superstep.ru/product/751SMA0103_02H/</url>
         <name>Мужские лоферы Lacoste UMPIRE</name>
         <vendor>Lacoste</vendor>
@@ -138816,7 +139038,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_platya</collectionId>
       </offer>
       <offer id="138205" available="true">
-        <custom_score>816</custom_score>
+        <custom_score>817</custom_score>
         <url>https://superstep.ru/product/RA5401_258/</url>
         <name>Носки Lacoste SOCKS</name>
         <vendor>Lacoste</vendor>
@@ -138835,7 +139057,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_noski</collectionId>
       </offer>
       <offer id="138208" available="true">
-        <custom_score>66</custom_score>
+        <custom_score>67</custom_score>
         <url>https://superstep.ru/product/AH1955_031/</url>
         <name>Мужской свитер Lacoste SWEATER</name>
         <vendor>Lacoste</vendor>
@@ -139441,7 +139663,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_rubashki</collectionId>
       </offer>
       <offer id="138340" available="true">
-        <custom_score>27</custom_score>
+        <custom_score>29</custom_score>
         <url>https://superstep.ru/product/CH0530_001/</url>
         <name>Мужская рубашка Lacoste</name>
         <vendor>Lacoste</vendor>
@@ -139460,7 +139682,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_rubashki</collectionId>
       </offer>
       <offer id="138346" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>12</custom_score>
         <url>https://superstep.ru/product/CH0530_166/</url>
         <name>Мужская рубашка Lacoste</name>
         <vendor>Lacoste</vendor>
@@ -140790,7 +141012,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_shapki</collectionId>
       </offer>
       <offer id="138610" available="true">
-        <custom_score>42</custom_score>
+        <custom_score>41</custom_score>
         <url>https://superstep.ru/product/RB2604_XFJ/</url>
         <name>Вязаная шапка Lacoste</name>
         <vendor>Lacoste</vendor>
@@ -141360,7 +141582,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_kurtki</collectionId>
       </offer>
       <offer id="138739" available="true">
-        <custom_score>24</custom_score>
+        <custom_score>32</custom_score>
         <url>https://superstep.ru/product/BF2517_02S/</url>
         <name>Женский длинный пуховик Lacoste с высоким воротом</name>
         <vendor>Lacoste</vendor>
@@ -141398,7 +141620,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_kurtki</collectionId>
       </offer>
       <offer id="138751" available="true">
-        <custom_score>11</custom_score>
+        <custom_score>13</custom_score>
         <url>https://superstep.ru/product/BF0504_02S/</url>
         <name>Женская куртка Lacoste с капюшоном</name>
         <vendor>Lacoste</vendor>
@@ -141435,8 +141657,27 @@ Natural Ivory Vachetta Beige</name>
         <picture>https://superstep.ru/upload/iblock/b70/64r64dtnmajxuhb3nxrym1mixydq4xvk/BF0504T01.jpg</picture>
         <collectionId>woman_kurtki</collectionId>
       </offer>
+      <offer id="138757" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/BF0506R_BMY/</url>
+        <name>Женская длинная парка Lacoste с капюшоном и боковым клапаном на пуговицах</name>
+        <vendor>Lacoste</vendor>
+        <model>длинная парка Lacoste с капюшоном и боковым клапаном на пуговицах</model>
+        <typePrefix>Женские парки</typePrefix>
+        <categoryId>186</categoryId>
+        <sales_notes>Скидка 30%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>27986.00</price>
+        <oldprice>39980.00</oldprice>
+        <param name="Пол">Женский</param>
+        <param name="Цвет" unit="RU">Хаки</param>
+        <description>Куртка Lacoste  стильная и спортивная одновременно. Модный крой идеально сочетается с любыми повседневными образами.</description>
+        <picture>https://superstep.ru/upload/iblock/cf1/3ptldn94pm97n39c5m9hpp84kesfgn4k/BF0506RBMY.jpg</picture>
+        <collectionId>woman_parki</collectionId>
+      </offer>
       <offer id="138760" available="true">
-        <custom_score>29</custom_score>
+        <custom_score>31</custom_score>
         <url>https://superstep.ru/product/BF0508_I1K/</url>
         <name>Женская лёгкая куртка Lacoste с капюшоном</name>
         <vendor>Lacoste</vendor>
@@ -141493,7 +141734,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_zhiletki</collectionId>
       </offer>
       <offer id="138769" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/BH2909_HDE/</url>
         <name>Мужская стёганная куртка Lacoste с капюшоном</name>
         <vendor>Lacoste</vendor>
@@ -141531,7 +141772,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_kurtki</collectionId>
       </offer>
       <offer id="138775" available="true">
-        <custom_score>56</custom_score>
+        <custom_score>58</custom_score>
         <url>https://superstep.ru/product/BH0506R_031/</url>
         <name>Мужская двусторонняя ветровка Lacoste</name>
         <vendor>Lacoste</vendor>
@@ -141683,7 +141924,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_pukhovik</collectionId>
       </offer>
       <offer id="138805" available="true">
-        <custom_score>115</custom_score>
+        <custom_score>114</custom_score>
         <url>https://superstep.ru/product/BF5326_6PI/</url>
         <name>Женский дутый короткий пуховик Lacoste оверсайз</name>
         <vendor>Lacoste</vendor>
@@ -141929,8 +142170,27 @@ Natural Ivory Vachetta Beige</name>
         <picture>https://superstep.ru/upload/iblock/0d2/t6k6uvgcto9rs7xm44oj9pmn93w9irna/BH0621031.jpg</picture>
         <collectionId>man_zhiletki</collectionId>
       </offer>
+      <offer id="138868" available="true">
+        <custom_score>1</custom_score>
+        <url>https://superstep.ru/product/BH2413_13L/</url>
+        <name>Мужская куртка Lacoste с капюшоном</name>
+        <vendor>Lacoste</vendor>
+        <model>Lacoste с капюшоном</model>
+        <typePrefix>Мужские куртки</typePrefix>
+        <categoryId>94</categoryId>
+        <sales_notes>Скидка 30%. Доставка по РФ. Оплата частями или в Сплит. Все модели подтверждены Честным знаком.</sales_notes>
+        <delivery>true</delivery>
+        <currencyId>RUB</currencyId>
+        <price>45486.00</price>
+        <oldprice>64980.00</oldprice>
+        <param name="Пол">Мужской</param>
+        <param name="Цвет" unit="RU">Синий</param>
+        <description>Куртка Lacoste теплая, стильная и спортивная одновременно. Модный крой идеально сочетается с любыми повседневными образами.</description>
+        <picture>https://superstep.ru/upload/iblock/454/oo0c1qkkj74f2xn8t4tfn2uhevpj5ya4/BH241313L.jpg</picture>
+        <collectionId>man_kurtki</collectionId>
+      </offer>
       <offer id="138874" available="true">
-        <custom_score>6</custom_score>
+        <custom_score>5</custom_score>
         <url>https://superstep.ru/product/PF5462_166/</url>
         <name>Женское Женское поло Lacoste приталенного кроя из эластичного хлопка</name>
         <vendor>Lacoste</vendor>
@@ -142120,7 +142380,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_polo</collectionId>
       </offer>
       <offer id="138940" available="true">
-        <custom_score>27</custom_score>
+        <custom_score>26</custom_score>
         <url>https://superstep.ru/product/PH9851_ZIH/</url>
         <name>Мужское поло Lacoste из смеси эластичного органического хлопка</name>
         <vendor>Lacoste</vendor>
@@ -143317,7 +143577,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>kids_kedy</collectionId>
       </offer>
       <offer id="139276" available="true">
-        <custom_score>27</custom_score>
+        <custom_score>28</custom_score>
         <url>https://superstep.ru/product/FH0910_10A/</url>
         <name>Мужские Мужские шорты Lacoste приталенного кроя</name>
         <vendor>Lacoste</vendor>
@@ -144400,7 +144660,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_noski</collectionId>
       </offer>
       <offer id="139462" available="true">
-        <custom_score>99</custom_score>
+        <custom_score>100</custom_score>
         <url>https://superstep.ru/product/AH1955_166/</url>
         <name>Мужской шерстяной свитер Lacoste на молнии</name>
         <vendor>Lacoste</vendor>
@@ -144856,7 +145116,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_svitery</collectionId>
       </offer>
       <offer id="139633" available="true">
-        <custom_score>26</custom_score>
+        <custom_score>25</custom_score>
         <url>https://superstep.ru/product/AF2587_ID2/</url>
         <name>Женский трикотажный свитер Lacoste Floral</name>
         <vendor>Lacoste</vendor>
@@ -145977,7 +146237,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_sportivnye-kostyumy</collectionId>
       </offer>
       <offer id="139996" available="true">
-        <custom_score>166</custom_score>
+        <custom_score>167</custom_score>
         <url>https://superstep.ru/product/XH7611_CCA/</url>
         <name>Мужской спортивный костюм Мужские флисовые брюки Lacoste для спорта Tennis</name>
         <vendor>Lacoste</vendor>
@@ -148902,7 +149162,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_slantsy</collectionId>
       </offer>
       <offer id="159553" available="true">
-        <custom_score>14</custom_score>
+        <custom_score>13</custom_score>
         <url>https://superstep.ru/product/751SFA0051_AQ5/</url>
         <name>Женские кроссовки Lacoste CLUB-LOW</name>
         <vendor>Lacoste</vendor>
@@ -149728,7 +149988,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_zhiletki</collectionId>
       </offer>
       <offer id="159982" available="true">
-        <custom_score>3</custom_score>
+        <custom_score>2</custom_score>
         <url>https://superstep.ru/product/BF0741_031/</url>
         <name>Женская куртка Lacoste BLOUSON</name>
         <vendor>Lacoste</vendor>
@@ -152180,7 +152440,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_krossovki</collectionId>
       </offer>
       <offer id="161089" available="true">
-        <custom_score>13</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/KZ745SMA0110_042/</url>
         <name>Мужские кеды Lacoste CARNABY PRO</name>
         <vendor>Lacoste</vendor>
@@ -153064,7 +153324,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>kids_svitery</collectionId>
       </offer>
       <offer id="161368" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>6</custom_score>
         <url>https://superstep.ru/product/KZBF0401_031/</url>
         <name>Женская жилетка Lacoste VEST</name>
         <vendor>Lacoste</vendor>
@@ -153443,7 +153703,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_yubki</collectionId>
       </offer>
       <offer id="161563" available="true">
-        <custom_score>11</custom_score>
+        <custom_score>10</custom_score>
         <url>https://superstep.ru/product/KZL1212_001/</url>
         <name>Мужское поло Lacoste POLO</name>
         <vendor>Lacoste</vendor>
@@ -153933,7 +154193,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_tolstovki</collectionId>
       </offer>
       <offer id="161845" available="true">
-        <custom_score>8</custom_score>
+        <custom_score>7</custom_score>
         <url>https://superstep.ru/product/KZTF0412_70V/</url>
         <name>Женская футболка Lacoste T-SHIRT</name>
         <vendor>Lacoste</vendor>
@@ -156572,7 +156832,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_sportivnye-shtany</collectionId>
       </offer>
       <offer id="163456" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>4</custom_score>
         <url>https://superstep.ru/product/XF9313_GTI/</url>
         <name>Женские спортивные штаны Lacoste TRACKSUIT TROUSERS</name>
         <vendor>Lacoste</vendor>
@@ -158879,7 +159139,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_rubashki</collectionId>
       </offer>
       <offer id="175675" available="true">
-        <custom_score>91</custom_score>
+        <custom_score>92</custom_score>
         <url>https://superstep.ru/product/CH5692T_001/</url>
         <name>Мужская рубашка Lacoste SHIRT</name>
         <vendor>Lacoste</vendor>
@@ -159312,7 +159572,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_platya</collectionId>
       </offer>
       <offer id="175768" available="true">
-        <custom_score>4</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/EF0511_166/</url>
         <name>Женское платье Lacoste DRESS</name>
         <vendor>Lacoste</vendor>
@@ -159547,7 +159807,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_platya</collectionId>
       </offer>
       <offer id="175816" available="true">
-        <custom_score>100</custom_score>
+        <custom_score>99</custom_score>
         <url>https://superstep.ru/product/EF2605R_70V/</url>
         <name>Женское платье Lacoste DRESS</name>
         <vendor>Lacoste</vendor>
@@ -160808,7 +161068,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_bryuki</collectionId>
       </offer>
       <offer id="176074" available="true">
-        <custom_score>21</custom_score>
+        <custom_score>25</custom_score>
         <url>https://superstep.ru/product/HH0505_031/</url>
         <name>Мужские брюки Lacoste TROUSERS</name>
         <vendor>Lacoste</vendor>
@@ -160826,7 +161086,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_bryuki</collectionId>
       </offer>
       <offer id="176077" available="true">
-        <custom_score>35</custom_score>
+        <custom_score>38</custom_score>
         <url>https://superstep.ru/product/HH0505_E8M/</url>
         <name>Мужские брюки Lacoste TROUSERS</name>
         <vendor>Lacoste</vendor>
@@ -160934,7 +161194,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_bryuki</collectionId>
       </offer>
       <offer id="176095" available="true">
-        <custom_score>169</custom_score>
+        <custom_score>171</custom_score>
         <url>https://superstep.ru/product/HH0980_80A/</url>
         <name>Мужские брюки Lacoste TROUSERS</name>
         <vendor>Lacoste</vendor>
@@ -161132,7 +161392,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_yubki</collectionId>
       </offer>
       <offer id="176158" available="true">
-        <custom_score>15</custom_score>
+        <custom_score>14</custom_score>
         <url>https://superstep.ru/product/JF1402_70V/</url>
         <name>Женская юбка Lacoste SKIRT</name>
         <vendor>Lacoste</vendor>
@@ -161745,7 +162005,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_polo</collectionId>
       </offer>
       <offer id="176416" available="true">
-        <custom_score>2</custom_score>
+        <custom_score>3</custom_score>
         <url>https://superstep.ru/product/PH0564_I1M/</url>
         <name>Мужское поло Lacoste POLO</name>
         <vendor>Lacoste</vendor>
@@ -162250,7 +162510,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_tolstovki</collectionId>
       </offer>
       <offer id="176575" available="true">
-        <custom_score>1</custom_score>
+        <custom_score>2</custom_score>
         <url>https://superstep.ru/product/SH1927_CCA/</url>
         <name>Мужская толстовка Lacoste SWEATSHIRT</name>
         <vendor>Lacoste</vendor>
@@ -162286,7 +162546,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_tolstovki</collectionId>
       </offer>
       <offer id="176590" available="true">
-        <custom_score>10</custom_score>
+        <custom_score>9</custom_score>
         <url>https://superstep.ru/product/SH7759_HBP/</url>
         <name>Толстовка Lacoste SWEATSHIRT</name>
         <vendor>Lacoste</vendor>
@@ -162782,7 +163042,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>woman_sportivnye-shtany</collectionId>
       </offer>
       <offer id="176734" available="true">
-        <custom_score>17</custom_score>
+        <custom_score>19</custom_score>
         <url>https://superstep.ru/product/XF0343_001/</url>
         <name>Женские спортивные штаны Lacoste TRACKSUIT TROUSERS</name>
         <vendor>Lacoste</vendor>
@@ -163467,7 +163727,7 @@ Natural Ivory Vachetta Beige</name>
         <collectionId>man_polo</collectionId>
       </offer>
       <offer id="176932" available="true">
-        <custom_score>97</custom_score>
+        <custom_score>96</custom_score>
         <url>https://superstep.ru/product/PH9851_HBA/</url>
         <name>Мужское поло Lacoste POLO</name>
         <vendor>Lacoste</vendor>
@@ -164080,7 +164340,7 @@ Natural Ivory Vachetta Beige</name>
         <oldprice>16990.00</oldprice>
         <param name="Пол">Мужской</param>
         <description/>
-        <picture>https://superstep.ru/upload/iblock/d14/8sz5t5zm55nwu7pzjvedlhn0x0z9nys9/PH77573LA.jpg</picture>
+        <picture>https://superstep.ru/upload/iblock/a7b/qtjb541v98pkqgea6tl1itd95zte711l/PH77573LA.jpg</picture>
         <collectionId>man_polo</collectionId>
       </offer>
       <offer id="177064" available="true">
@@ -166008,6 +166268,14 @@ Natural Ivory Vachetta Beige</name>
         <picture>https://superstep.ru/upload/iblock/ee3/udsp6u6zd63fp9wqp520yhuhvnslnq3f/L1212031.jpg</picture>
         <picture>https://superstep.ru/upload/iblock/15e/szyovu07o7trf5nold1tuh3gqeyeukz2/L1212132.jpg</picture>
       </collection>
+      <collection id="man_kurtki">
+        <name>Мужские куртки в SuperStep</name>
+        <url>https://superstep.ru/catalog/man/odezhda/kurtki/</url>
+        <description>Оригинальная одежда и обувь мировых брендов в SuperStep. Доступна оплата частями!</description>
+        <picture>https://superstep.ru/upload/iblock/955/8l7uwb6yp7i5syswdto45t5yopbpyoxx/NF00CP07HV21.jpg</picture>
+        <picture>https://superstep.ru/upload/iblock/48a/6222h3wvlpcmcgufhrxzmwb1r7hp3ret/NF0A3C8DZU31.jpg</picture>
+        <picture>https://superstep.ru/upload/iblock/b01/la0boj0kwtfifsnayh5txoelk8gzjp0x/ADGK8550R00.jpg</picture>
+      </collection>
       <collection id="woman_polo">
         <name>Женские поло в SuperStep</name>
         <url>https://superstep.ru/catalog/woman/odezhda/polo/</url>
@@ -166063,14 +166331,6 @@ Natural Ivory Vachetta Beige</name>
         <picture>https://superstep.ru/upload/iblock/ca6/qajzn3t1plu9o521x41sisuhwifipctl/LJB00101025D01CC001.jpg</picture>
         <picture>https://superstep.ru/upload/iblock/fa4/hrwzjk6fcll4tb1k70optpwtdqbdefq7/LJG00101027D01CH001.jpg</picture>
         <picture>https://superstep.ru/upload/iblock/3e3/pqssrhzc29vd6ewkdeg29hvd3jlbuu0x/GXJ04CVB022FUC9002.jpg</picture>
-      </collection>
-      <collection id="man_kurtki">
-        <name>Мужские куртки в SuperStep</name>
-        <url>https://superstep.ru/catalog/man/odezhda/kurtki/</url>
-        <description>Оригинальная одежда и обувь мировых брендов в SuperStep. Доступна оплата частями!</description>
-        <picture>https://superstep.ru/upload/iblock/48a/6222h3wvlpcmcgufhrxzmwb1r7hp3ret/NF0A3C8DZU31.jpg</picture>
-        <picture>https://superstep.ru/upload/iblock/b01/la0boj0kwtfifsnayh5txoelk8gzjp0x/ADGK8550R00.jpg</picture>
-        <picture>https://superstep.ru/upload/iblock/d41/oksv7oe9sc76d4kt12f42bamczodiwy9/AN859369713.jpg</picture>
       </collection>
       <collection id="woman_kurtki">
         <name>Женские куртки в SuperStep</name>
@@ -166379,9 +166639,9 @@ Natural Ivory Vachetta Beige</name>
         <name>Мужские свитеры в SuperStep</name>
         <url>https://superstep.ru/catalog/man/odezhda/svitery/</url>
         <description>Оригинальная одежда и обувь мировых брендов в SuperStep. Доступна оплата частями!</description>
+        <picture>https://superstep.ru/upload/iblock/ccf/vnxq6u0l5fkk4hhuvkgikw0hxfnrnhwc/LB24FWESSMUKN301.jpg</picture>
         <picture>https://superstep.ru/upload/iblock/add/st7inrpfi5w2fkeyat2zvbvfsf3uuc6i/LB24FWESSMUKN302.jpg</picture>
         <picture>https://superstep.ru/upload/iblock/012/l9x29lw5rrqy6kg6rx2z5sjgsemf5o3e/UNTAKUMISYH.jpg</picture>
-        <picture>https://superstep.ru/upload/iblock/c81/it0tq3ak8ry9fn4894bt7nza6ttv22ub/UNTAKUMITAS.jpg</picture>
       </collection>
       <collection id="man_sportivnye-kostyumy">
         <name>Мужские спортивные костюмы в SuperStep</name>
